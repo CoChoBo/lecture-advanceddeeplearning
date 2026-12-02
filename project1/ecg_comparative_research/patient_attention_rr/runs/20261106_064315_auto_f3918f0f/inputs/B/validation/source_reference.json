@@ -1,0 +1,6 @@
+{
+  "cache": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/baselines/xia2023_cnn_transformer/cache/B/validation",
+  "cache_complete_sha256": "f500f4df8e15362b819a95c7ced9f28207dad9943b1a373d345b73dfc7d25ad6",
+  "waves_path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/baselines/xia2023_cnn_transformer/cache/B/validation/waves.npy",
+  "waves_sha256": "4ac423c18c9cc331469cdfa41ae23274ce8ce2e195974e5eb8232ce041390f47"
+}

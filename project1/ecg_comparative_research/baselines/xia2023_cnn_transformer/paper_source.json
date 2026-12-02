@@ -1,0 +1,20 @@
+{
+  "file": "1-s2.0-S1746809423007048-main.pdf",
+  "sha256": "4cd9dd7c4c058a284ee0dd3507eecb8ccc02f0d74c8be6301da49c4da3450a00",
+  "doi": "10.1016/j.bspc.2023.105271",
+  "pages_inspected": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "figures_inspected": [
+    2,
+    3,
+    5
+  ],
+  "table_inspected": 3
+}

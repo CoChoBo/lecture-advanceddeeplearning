@@ -1,0 +1,325 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "model": "M0",
+      "status": "PASS",
+      "device": "cpu",
+      "batch_size": 128,
+      "parameter_count": 68739,
+      "batch_forward_backward_seconds": 0.0548951905220747,
+      "rough_train_epoch_seconds": 13.614007249474525,
+      "timing_note": "single-batch extrapolation, not a measured full GPU epoch",
+      "gpu_peak_allocated_MiB": null,
+      "current_shape": [
+        128,
+        1,
+        280
+      ],
+      "normal_shape": null,
+      "embedding_shape": [
+        128,
+        128
+      ],
+      "normal_embedding_shape": null,
+      "RR_feature_shape": [
+        128,
+        2
+      ],
+      "signed_difference_shape": null,
+      "classifier_input_shape": [
+        128,
+        130
+      ],
+      "output_shape": [
+        128,
+        3
+      ],
+      "cnn_layer_shapes": {
+        "cnn_0_Conv1d": [
+          128,
+          32,
+          280
+        ],
+        "cnn_1_ReLU": [
+          128,
+          32,
+          280
+        ],
+        "cnn_2_MaxPool1d": [
+          128,
+          32,
+          140
+        ],
+        "cnn_3_Conv1d": [
+          128,
+          64,
+          140
+        ],
+        "cnn_4_ReLU": [
+          128,
+          64,
+          140
+        ],
+        "cnn_5_MaxPool1d": [
+          128,
+          64,
+          70
+        ],
+        "cnn_6_Conv1d": [
+          128,
+          128,
+          70
+        ],
+        "cnn_7_ReLU": [
+          128,
+          128,
+          70
+        ],
+        "cnn_8_AdaptiveAvgPool1d": [
+          128,
+          128,
+          1
+        ]
+      },
+      "normal_gradient_sum": null,
+      "CNN_encoded_waveforms": 128,
+      "train_only_weights": [
+        0.3454878032207489,
+        54.22563934326172,
+        11.480998992919922
+      ]
+    },
+    {
+      "model": "M1",
+      "status": "PASS",
+      "device": "cpu",
+      "batch_size": 128,
+      "parameter_count": 117891,
+      "batch_forward_backward_seconds": 0.05551570001989603,
+      "rough_train_epoch_seconds": 13.767893604934216,
+      "timing_note": "single-batch extrapolation, not a measured full GPU epoch",
+      "gpu_peak_allocated_MiB": null,
+      "current_shape": [
+        128,
+        1,
+        280
+      ],
+      "normal_shape": [
+        2,
+        5,
+        1,
+        280
+      ],
+      "embedding_shape": [
+        128,
+        128
+      ],
+      "normal_embedding_shape": [
+        128,
+        5,
+        128
+      ],
+      "RR_feature_shape": [
+        128,
+        2
+      ],
+      "signed_difference_shape": [
+        128,
+        128
+      ],
+      "classifier_input_shape": [
+        128,
+        514
+      ],
+      "output_shape": [
+        128,
+        3
+      ],
+      "cnn_layer_shapes": {
+        "cnn_0_Conv1d": [
+          138,
+          32,
+          280
+        ],
+        "cnn_1_ReLU": [
+          138,
+          32,
+          280
+        ],
+        "cnn_2_MaxPool1d": [
+          138,
+          32,
+          140
+        ],
+        "cnn_3_Conv1d": [
+          138,
+          64,
+          140
+        ],
+        "cnn_4_ReLU": [
+          138,
+          64,
+          140
+        ],
+        "cnn_5_MaxPool1d": [
+          138,
+          64,
+          70
+        ],
+        "cnn_6_Conv1d": [
+          138,
+          128,
+          70
+        ],
+        "cnn_7_ReLU": [
+          138,
+          128,
+          70
+        ],
+        "cnn_8_AdaptiveAvgPool1d": [
+          138,
+          128,
+          1
+        ]
+      },
+      "normal_gradient_sum": 0.013246369548141956,
+      "CNN_encoded_waveforms": 138,
+      "train_only_weights": [
+        0.3454878032207489,
+        54.22563934326172,
+        11.480998992919922
+      ]
+    },
+    {
+      "model": "M2",
+      "status": "PASS",
+      "device": "cpu",
+      "batch_size": 128,
+      "parameter_count": 150659,
+      "batch_forward_backward_seconds": 0.0506479786708951,
+      "rough_train_epoch_seconds": 12.560698710381985,
+      "timing_note": "single-batch extrapolation, not a measured full GPU epoch",
+      "gpu_peak_allocated_MiB": null,
+      "current_shape": [
+        128,
+        1,
+        280
+      ],
+      "normal_shape": [
+        2,
+        5,
+        1,
+        280
+      ],
+      "embedding_shape": [
+        128,
+        128
+      ],
+      "normal_embedding_shape": [
+        128,
+        5,
+        128
+      ],
+      "RR_feature_shape": [
+        128,
+        2
+      ],
+      "signed_difference_shape": [
+        128,
+        128
+      ],
+      "classifier_input_shape": [
+        128,
+        514
+      ],
+      "output_shape": [
+        128,
+        3
+      ],
+      "cnn_layer_shapes": {
+        "cnn_0_Conv1d": [
+          138,
+          32,
+          280
+        ],
+        "cnn_1_ReLU": [
+          138,
+          32,
+          280
+        ],
+        "cnn_2_MaxPool1d": [
+          138,
+          32,
+          140
+        ],
+        "cnn_3_Conv1d": [
+          138,
+          64,
+          140
+        ],
+        "cnn_4_ReLU": [
+          138,
+          64,
+          140
+        ],
+        "cnn_5_MaxPool1d": [
+          138,
+          64,
+          70
+        ],
+        "cnn_6_Conv1d": [
+          138,
+          128,
+          70
+        ],
+        "cnn_7_ReLU": [
+          138,
+          128,
+          70
+        ],
+        "cnn_8_AdaptiveAvgPool1d": [
+          138,
+          128,
+          1
+        ]
+      },
+      "normal_gradient_sum": 0.013246717862784863,
+      "CNN_encoded_waveforms": 138,
+      "train_only_weights": [
+        0.3454878032207489,
+        54.22563934326172,
+        11.480998992919922
+      ],
+      "attention_weight_shape": [
+        128,
+        4,
+        5
+      ],
+      "Q_gradient_norm": 2.545716597524006e-07,
+      "K_gradient_norm": 2.5479829446339863e-07
+    }
+  ],
+  "common_initial_component_hashes": [
+    {
+      "CNN": "92e2867f400c68bf026104c720bed8c990480b8171f0c260b806e9f461d2dafb",
+      "MLP_output": "a4829818e1b2c4cb8c367ead0343976ea702a47529b58f932c44bfb6e6b656af",
+      "MLP_all": "38439688d31cf5d835cfd5c400fd599ffaf97d88d805f0e7b8e2e4db854fd613"
+    },
+    {
+      "CNN": "92e2867f400c68bf026104c720bed8c990480b8171f0c260b806e9f461d2dafb",
+      "MLP_output": "a4829818e1b2c4cb8c367ead0343976ea702a47529b58f932c44bfb6e6b656af",
+      "MLP_all": "fd255cb7171b01dd63f79f766b7097998712b1b44538faba04bd3a5b01cfd234"
+    },
+    {
+      "CNN": "92e2867f400c68bf026104c720bed8c990480b8171f0c260b806e9f461d2dafb",
+      "MLP_output": "a4829818e1b2c4cb8c367ead0343976ea702a47529b58f932c44bfb6e6b656af",
+      "MLP_all": "fd255cb7171b01dd63f79f766b7097998712b1b44538faba04bd3a5b01cfd234"
+    }
+  ],
+  "config_digest": "16f90b8c9a646f4f31a2b70f0086032241cd3c98e0e5a5b2f21d2e4dbcb44197",
+  "run_identity": "e103657ec861834d429f32e78df3e2b9ba6d98eebd517138b1451e9611e523bd",
+  "input_train_sha256": "d39604d27230c04d7c8954a2336e4db3fbfffe6f27b458b269baf53c55183618",
+  "CPU_smoke_not_GPU_benchmark": true,
+  "main_training_started": false
+}

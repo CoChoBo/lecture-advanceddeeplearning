@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "hashes": {
+    "roc_pr_curve_S.csv": "614d5eab2856882937d8d7c326ebf9e5f2b349e4be701e45967304c1a4381031",
+    "metrics.json": "feb0ed1471a998dd2af8b9235ea0be02a90d60cad72e2da191b5074bef3b4e63",
+    "one_vs_rest_metrics.csv": "10365d6a68374fdcddc18f4723418a608a8c35cbb70438ebcc60b6f36c6546a6",
+    "attention_analysis.csv": "432948ce0c4bb08f2ec11ff821f455cfdb72f0481f168234ef86f81248acdd4b",
+    "relative_rr_analysis.csv": "5594f9164f9aeac47f4c247b3ab65c6ddf8a26b010c765ae2b2b196624e89ea8",
+    "classification_report.csv": "10365d6a68374fdcddc18f4723418a608a8c35cbb70438ebcc60b6f36c6546a6",
+    "roc_pr_curve_micro.csv": "4b90bb7e688e05112eafd0bb238a7e7b914810c78d48503c4bcc975020126f6e",
+    "per_patient_extended_metrics.csv": "cf6f0bd2316ec0558505f747e3a26b8759b6477e1ad3df1e55b9de3f031a43be",
+    "roc_pr_curve_N.csv": "f14672f77ad452775c17e8f9de28e2c4cf4bb347fba2fb3cf7ead2e680b86640",
+    "per_record_extended_metrics.csv": "233ab241fed45521ef335177214355ed0c7978bb3f98ea585394df2e93c3c1f4",
+    "overall_metrics.csv": "10ff4dc618116e420291acb0ad95a13c1e9caf5877a30c9ad23f29a45c1f3907",
+    "confusion_matrix_normalized_true.csv": "d3271ce70b3d3395c92d28751fa9b8892ee3f05b4b18249681aab1fbbaf2ee78",
+    "beat_predictions.csv": "8ddb45c57aae60590fd05a3324f6d9fa35aef9ca5d0a3505c92072355618c105",
+    "undefined_metrics.csv": "3278216d61d64c00bf975609490bb8dc8820c01565e95cd93e94bf41bd061414",
+    "roc_pr_curves.png": "d96d4df1c753c10d57c9e343c4d51a48dc5dd50eea57352429c31fe38ba33771",
+    "confusion_matrix.csv": "2400d6ae499e2541cd3ee24d046efb24386a8bf9dc8842be2b7a3e7eb431eb5d",
+    "confusion_matrix_normalized_predicted.csv": "397c5b498be9085dce1e7912452eb41018914f08e41e663411f8ebede305a5d4",
+    "attention_class_summary.csv": "f707eff369fa6e809f136c0ee5ec71b39f5aec68794fe7e6b7849c3570d08da2",
+    "roc_pr_curve_V.csv": "42b5e73ecdfce376f286a75bf74a9bd9d1dc659ee41d0506a3fde3980132c5b5",
+    "confusion_matrix.png": "1c5d3ce106b289f731a16ea66d95808d4a1ecb0af56645b52712f080573798e5"
+  }
+}

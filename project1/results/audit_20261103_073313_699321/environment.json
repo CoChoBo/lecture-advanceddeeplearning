@@ -1,0 +1,18 @@
+{
+  "python": "3.13.15 | packaged by conda-forge | (main, Aug 10 2026, 13:05:01) [GCC 14.4.0]",
+  "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.39",
+  "project_root": "/home/jovyan/lecture-advanceddeeplearning/project1",
+  "cwd": "/home/jovyan/lecture-advanceddeeplearning/project1",
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "wfdb": "4.3.1",
+  "torch": "2.11.0+cu128",
+  "scikit-learn": "1.9.0",
+  "cuda_available": true,
+  "gpus": [
+    {
+      "name": "NVIDIA RTX 5000 Ada Generation",
+      "total_memory_GiB": 31.47
+    }
+  ]
+}

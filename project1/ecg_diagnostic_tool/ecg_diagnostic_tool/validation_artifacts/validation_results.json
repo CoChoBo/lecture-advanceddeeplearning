@@ -1,0 +1,23 @@
+{
+  "synthetic_only": true,
+  "actual_server_checkpoint_available": false,
+  "test_samples": 66,
+  "exact_saved_predictions_and_metrics": true,
+  "raw_annotation_crop_time_alignment": true,
+  "no_retraining": true,
+  "model_weights_unchanged": true,
+  "original_preprocessing_reused": true,
+  "all_9_types_including_empty_types": true,
+  "all_66_png_one_to_one": true,
+  "resume_reused_65_and_repaired_1": true,
+  "strict_reference_mismatch_detection": true,
+  "ambiguous_checkpoint_rejected": true,
+  "zip_contains_all_66_png": true,
+  "scale_corrected_no_false_distortion": true,
+  "fixture_location": "C:\\Users\\gimy5\\AppData\\Local\\Temp\\ecg_diagnostic_validation_a24g7tft",
+  "final_preview_and_cross_session_cache": true,
+  "reference_signature_and_epoch_mismatch_rejected": true,
+  "original_source_sha256_verified": true,
+  "checkpoint_inventory_metadata_verified": true,
+  "limitations": "Synthetic validation only; actual school-server checkpoint/data not present locally."
+}

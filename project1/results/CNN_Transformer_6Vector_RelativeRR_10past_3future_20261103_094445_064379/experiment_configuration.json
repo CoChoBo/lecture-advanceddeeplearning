@@ -1,0 +1,317 @@
+{
+  "active_classes": [
+    "N",
+    "S",
+    "V"
+  ],
+  "all_classes": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "aami_mapping": {
+    "N": [
+      "N",
+      "L",
+      "R",
+      "e",
+      "j"
+    ],
+    "S": [
+      "A",
+      "a",
+      "J",
+      "S"
+    ],
+    "V": [
+      "V",
+      "E"
+    ],
+    "F": [
+      "F"
+    ],
+    "Q": [
+      "/",
+      "f",
+      "Q"
+    ]
+  },
+  "architecture": "sixvector_concat_relative_rr",
+  "experiment_name": "CNN_Transformer_6Vector_RelativeRR_10past_3future",
+  "rr_unit_checks": {
+    "exact_10past_3future_indices": true,
+    "current_intervals_excluded": true,
+    "all_record_boundaries": true,
+    "missing_baseline_explicit": true,
+    "raw_seconds_before_ratios": true,
+    "no_cross_record_state": true,
+    "training_only_relative_normalization": true,
+    "constant_feature_safe": true
+  },
+  "baseline_source": "embedded experiment_configuration.json",
+  "baseline_source_sha256": "656561da5ec0d6749d108a5e0da334f3dee3224ed107aaf4c26e8ca9b530aacc",
+  "synthetic_model_checks": {
+    "device": "cuda",
+    "torch": "2.11.0+cu128",
+    "baseline_parameters": 517251,
+    "parameters": 517507,
+    "parameter_increase": 256,
+    "parameter_increase_percent": 0.049492412774454486,
+    "shared_cnn_calls": 1,
+    "center_index": 2,
+    "interface_max_abs_diff": 0.0,
+    "center_direct_gradient_norm": 0.03758714720606804,
+    "transformer_token_gradient_l1": [
+      0.7137409448623657,
+      0.6871966123580933,
+      0.7223060727119446,
+      0.7512809038162231,
+      0.6789668202400208
+    ],
+    "forward_pass": true,
+    "concat_order": true,
+    "gradient_pass": true,
+    "optimizer_steps": 0
+  },
+  "settings": {
+    "seed": 42,
+    "sequence_length": 5,
+    "embedding_dim": 128,
+    "rr_dim": 4,
+    "encoder_layers": 2,
+    "attention_heads": 4,
+    "feedforward_dim": 256,
+    "dropout": 0.1,
+    "batch_size": 128,
+    "epochs": 30,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "patience": 6,
+    "gradient_clip": 1.0,
+    "use_amp": false,
+    "num_workers": 0,
+    "validation_patients": 4,
+    "context_policy": "active_only",
+    "normalization": "train_record_beats_global_zscore",
+    "loss": "train_center_count_inverse_frequency_weighted_CE",
+    "augmentation": false,
+    "classifier": "LayerNorm(768)-Linear(768,256)-GELU-Dropout(0.2)-Linear(256,3)",
+    "concat_order": [
+      "h3",
+      "z1",
+      "z2",
+      "z3",
+      "z4",
+      "z5"
+    ],
+    "classifier_dropout": 0.2,
+    "optimizer_betas": [
+      0.9,
+      0.999
+    ],
+    "optimizer_eps": 1e-08,
+    "weighted_sampling": false,
+    "rr_feature_names": [
+      "RR_prev",
+      "RR_next",
+      "RR_prev_relative",
+      "RR_next_relative"
+    ],
+    "relative_rr_past": 10,
+    "relative_rr_future": 3,
+    "relative_rr_statistic": "median",
+    "relative_rr_current_intervals_excluded": true,
+    "relative_rr_empty_policy": "reject_window",
+    "relative_rr_partial_boundary": true
+  },
+  "effective_precision": "fp32",
+  "split": {
+    "protocol": "DS1 minus 201; DS2 unchanged; validation from remaining DS1",
+    "seed": 42,
+    "records": {
+      "train": [
+        "101",
+        "106",
+        "108",
+        "109",
+        "112",
+        "114",
+        "118",
+        "119",
+        "122",
+        "124",
+        "203",
+        "205",
+        "207",
+        "208",
+        "209",
+        "215",
+        "230"
+      ],
+      "validation": [
+        "115",
+        "116",
+        "220",
+        "223"
+      ],
+      "test": [
+        "100",
+        "103",
+        "105",
+        "111",
+        "113",
+        "117",
+        "121",
+        "123",
+        "200",
+        "202",
+        "210",
+        "212",
+        "213",
+        "214",
+        "219",
+        "221",
+        "222",
+        "228",
+        "231",
+        "232",
+        "233",
+        "234"
+      ]
+    },
+    "patients": {
+      "train": [
+        "p101",
+        "p106",
+        "p108",
+        "p109",
+        "p112",
+        "p114",
+        "p118",
+        "p119",
+        "p122",
+        "p124",
+        "p203",
+        "p205",
+        "p207",
+        "p208",
+        "p209",
+        "p215",
+        "p230"
+      ],
+      "validation": [
+        "p115",
+        "p116",
+        "p220",
+        "p223"
+      ],
+      "test": [
+        "p100",
+        "p103",
+        "p105",
+        "p111",
+        "p113",
+        "p117",
+        "p121",
+        "p123",
+        "p200",
+        "p201_202",
+        "p210",
+        "p212",
+        "p213",
+        "p214",
+        "p219",
+        "p221",
+        "p222",
+        "p228",
+        "p231",
+        "p232",
+        "p233",
+        "p234"
+      ]
+    },
+    "excluded_records": [
+      "201"
+    ],
+    "standard_excluded_paced_records": [
+      "102",
+      "104",
+      "107",
+      "217"
+    ],
+    "validation_selection": "train-pool class count balance only; no test metrics",
+    "validation_candidate_score": 0.009087924030818734,
+    "reuse_source": "embedded experiment_configuration.json::split",
+    "source_sha256": "656561da5ec0d6749d108a5e0da334f3dee3224ed107aaf4c26e8ca9b530aacc"
+  },
+  "normalization": {
+    "wave_mean": -0.352678577492265,
+    "wave_std": 0.4997891550805121,
+    "rr_mean": [
+      0.7665299773216248,
+      0.7665320634841919,
+      1.0158376693725586,
+      1.019527792930603
+    ],
+    "rr_std": [
+      0.549148440361023,
+      0.5491434335708618,
+      0.458284854888916,
+      0.5167089104652405
+    ],
+    "fit_records": [
+      "101",
+      "106",
+      "108",
+      "109",
+      "112",
+      "114",
+      "118",
+      "119",
+      "122",
+      "124",
+      "203",
+      "205",
+      "207",
+      "208",
+      "209",
+      "215",
+      "230"
+    ],
+    "rr_feature_names": [
+      "RR_prev",
+      "RR_next",
+      "RR_prev_relative",
+      "RR_next_relative"
+    ],
+    "relative_observed_std": [
+      0.458284854888916,
+      0.5167089104652405
+    ],
+    "relative_fit_rows": 40006,
+    "constant_relative_features": [],
+    "absolute_rr_statistics": "reused original training statistics after verification",
+    "relative_rr_statistics": "fit using raw relative ratios of training-record rows only"
+  },
+  "class_weights": [
+    0.3642283378487571,
+    19.98695878977569,
+    4.891484744031661
+  ],
+  "processed_npz": "/home/jovyan/lecture-advanceddeeplearning/project1/data/processed/mitdb_beats_aami_singlelead_0p25_0p45.npz",
+  "metadata_csv": "/home/jovyan/lecture-advanceddeeplearning/project1/data/processed/mitdb_beats_aami_singlelead_0p25_0p45.metadata.csv",
+  "input_length": 252,
+  "target_samples": {
+    "train": 38315,
+    "validation": 8938,
+    "test": 48255
+  },
+  "torch": "2.11.0+cu128",
+  "python": "3.13.15 | packaged by conda-forge | (main, Aug 10 2026, 13:05:01) [GCC 14.4.0]",
+  "device": "cuda",
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "protocol_note": "Patient-disjoint DS1/DS2 variant; 201 removed; DS2 unchanged",
+  "context_note": "active_only excludes windows containing inactive classes; all_aami permits unlabeled context"
+}

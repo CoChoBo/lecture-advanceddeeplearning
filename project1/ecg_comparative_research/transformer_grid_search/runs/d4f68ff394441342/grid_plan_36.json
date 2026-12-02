@@ -1,0 +1,290 @@
+[
+  {
+    "id": "M1_SEQ10_RR1_DATASET_A_SEED42",
+    "model": "M1",
+    "sequence_length": 10,
+    "rr_dim": 1,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ10_RR1_DATASET_B_SEED42",
+    "model": "M1",
+    "sequence_length": 10,
+    "rr_dim": 1,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ10_RR2_DATASET_A_SEED42",
+    "model": "M1",
+    "sequence_length": 10,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ10_RR2_DATASET_B_SEED42",
+    "model": "M1",
+    "sequence_length": 10,
+    "rr_dim": 2,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ10_RR3_DATASET_A_SEED42",
+    "model": "M1",
+    "sequence_length": 10,
+    "rr_dim": 3,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ10_RR3_DATASET_B_SEED42",
+    "model": "M1",
+    "sequence_length": 10,
+    "rr_dim": 3,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ15_RR1_DATASET_A_SEED42",
+    "model": "M1",
+    "sequence_length": 15,
+    "rr_dim": 1,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ15_RR1_DATASET_B_SEED42",
+    "model": "M1",
+    "sequence_length": 15,
+    "rr_dim": 1,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ15_RR2_DATASET_A_SEED42",
+    "model": "M1",
+    "sequence_length": 15,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ15_RR2_DATASET_B_SEED42",
+    "model": "M1",
+    "sequence_length": 15,
+    "rr_dim": 2,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ15_RR3_DATASET_A_SEED42",
+    "model": "M1",
+    "sequence_length": 15,
+    "rr_dim": 3,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M1_SEQ15_RR3_DATASET_B_SEED42",
+    "model": "M1",
+    "sequence_length": 15,
+    "rr_dim": 3,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ10_RR1_DATASET_A_SEED42",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 1,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ10_RR1_DATASET_B_SEED42",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 1,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ10_RR2_DATASET_A_SEED42",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ10_RR2_DATASET_B_SEED42",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 2,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ10_RR3_DATASET_A_SEED42",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 3,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ10_RR3_DATASET_B_SEED42",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 3,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ15_RR1_DATASET_A_SEED42",
+    "model": "M2",
+    "sequence_length": 15,
+    "rr_dim": 1,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ15_RR1_DATASET_B_SEED42",
+    "model": "M2",
+    "sequence_length": 15,
+    "rr_dim": 1,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ15_RR2_DATASET_A_SEED42",
+    "model": "M2",
+    "sequence_length": 15,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ15_RR2_DATASET_B_SEED42",
+    "model": "M2",
+    "sequence_length": 15,
+    "rr_dim": 2,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ15_RR3_DATASET_A_SEED42",
+    "model": "M2",
+    "sequence_length": 15,
+    "rr_dim": 3,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M2_SEQ15_RR3_DATASET_B_SEED42",
+    "model": "M2",
+    "sequence_length": 15,
+    "rr_dim": 3,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ10_RR1_DATASET_A_SEED42",
+    "model": "M3",
+    "sequence_length": 10,
+    "rr_dim": 1,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ10_RR1_DATASET_B_SEED42",
+    "model": "M3",
+    "sequence_length": 10,
+    "rr_dim": 1,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ10_RR2_DATASET_A_SEED42",
+    "model": "M3",
+    "sequence_length": 10,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ10_RR2_DATASET_B_SEED42",
+    "model": "M3",
+    "sequence_length": 10,
+    "rr_dim": 2,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ10_RR3_DATASET_A_SEED42",
+    "model": "M3",
+    "sequence_length": 10,
+    "rr_dim": 3,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ10_RR3_DATASET_B_SEED42",
+    "model": "M3",
+    "sequence_length": 10,
+    "rr_dim": 3,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ15_RR1_DATASET_A_SEED42",
+    "model": "M3",
+    "sequence_length": 15,
+    "rr_dim": 1,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ15_RR1_DATASET_B_SEED42",
+    "model": "M3",
+    "sequence_length": 15,
+    "rr_dim": 1,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ15_RR2_DATASET_A_SEED42",
+    "model": "M3",
+    "sequence_length": 15,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ15_RR2_DATASET_B_SEED42",
+    "model": "M3",
+    "sequence_length": 15,
+    "rr_dim": 2,
+    "dataset": "B",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ15_RR3_DATASET_A_SEED42",
+    "model": "M3",
+    "sequence_length": 15,
+    "rr_dim": 3,
+    "dataset": "A",
+    "cls": false
+  },
+  {
+    "id": "M3_SEQ15_RR3_DATASET_B_SEED42",
+    "model": "M3",
+    "sequence_length": 15,
+    "rr_dim": 3,
+    "dataset": "B",
+    "cls": false
+  }
+]

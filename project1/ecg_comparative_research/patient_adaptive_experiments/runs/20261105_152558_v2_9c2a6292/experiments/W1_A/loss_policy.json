@@ -1,0 +1,9 @@
+{
+  "loss": "cross_entropy",
+  "train_only_class_weights": [
+    0.3460065722465515,
+    47.16059875488281,
+    11.276847839355469
+  ],
+  "reduction": "sum(weight_i * CE_i) / number_of_predictions in each TBPTT chunk"
+}

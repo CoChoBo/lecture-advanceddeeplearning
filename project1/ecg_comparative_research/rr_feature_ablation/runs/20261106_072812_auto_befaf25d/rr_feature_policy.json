@@ -1,0 +1,57 @@
+{
+  "fitted_split": "train",
+  "features": [
+    "rr_absolute_raw",
+    "rr_history_0_normalized_raw",
+    "rr_history_1_normalized_raw",
+    "rr_history_2_normalized_raw",
+    "rr_history_3_normalized_raw",
+    "rr_history_4_normalized_raw"
+  ],
+  "lower": [
+    0.3194444444444444,
+    0.42599222614728727,
+    0.42599222614728727,
+    0.42599222614728727,
+    0.42599222614728727,
+    0.4256990893656816
+  ],
+  "upper": [
+    1.4662138888888774,
+    2.108370645254028,
+    2.108370645254028,
+    2.108370645254028,
+    2.108370645254028,
+    2.114804097564331
+  ],
+  "train_ids_sha256": "97018aba1da220da16a785c94cb2b8c3134bdb82e72a3924a9d3043c8061b4e0",
+  "train_raw_sha256": "9d0a9614e99f97cba0d792c97eebb8640aa7c6abe53587b9247f67b3f617d10d",
+  "absolute_unit": "seconds; quantile clipping only, no standardization",
+  "common_relative_policy": {
+    "fitted_split": "train",
+    "fitted_beats": 31722,
+    "epsilon_seconds": 1e-06,
+    "quantiles": [
+      0.001,
+      0.999
+    ],
+    "normal_RR": "median of four intervals strictly between the initial five N beats",
+    "features": [
+      "RR_ratio_prev",
+      "RR_ratio_normal"
+    ],
+    "lower": [
+      0.4002341366501302,
+      0.4256990893656816
+    ],
+    "upper": [
+      2.852269847610226,
+      2.114804097564331
+    ],
+    "train_raw_ratios_sha256": "e18b59ca31a815a1b37daf06baa7631c5d23668762e1bd802fe8310aec648a6d",
+    "train_ids_sha256": "97018aba1da220da16a785c94cb2b8c3134bdb82e72a3924a9d3043c8061b4e0"
+  },
+  "history_policy": "lags 4..1 pooled Train quantiles; current lag uses exact existing normal-ratio clipping",
+  "exploratory_followup": true,
+  "Test_used_for_tuning": false
+}

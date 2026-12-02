@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "models": {
+    "M0": {
+      "status": "PASS",
+      "severe": [],
+      "warnings": [],
+      "interpretation": "Diagnostic only; a five-epoch pilot does not establish model superiority"
+    },
+    "M1": {
+      "status": "PASS",
+      "severe": [],
+      "warnings": [],
+      "interpretation": "Diagnostic only; a five-epoch pilot does not establish model superiority"
+    },
+    "M2": {
+      "status": "PASS",
+      "severe": [],
+      "warnings": [],
+      "interpretation": "Diagnostic only; a five-epoch pilot does not establish model superiority"
+    }
+  },
+  "remaining_max_budget_seconds": 0.0,
+  "based_on": "measured recent pilot epoch Train+Validation wall time on this device; no Early Stopping savings assumed",
+  "main_training_started": true,
+  "main_requires_explicit_user_approval": false
+}

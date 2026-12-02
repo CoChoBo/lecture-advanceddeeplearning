@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "oracle": true,
+  "input_policy": "offline_legacy_tend",
+  "hashes": {
+    "A/train": "78e5976a79e9511857d33a0be56912b5b3be2721f55fe329e9a031d3b667f5a5",
+    "A/validation": "e728f9d1095fea61c2a4381fcb6a9c0cdd25b8cf6c93167ef7af34b220bb7734",
+    "A/test": "d424842ef1b69d3d85e3ec22534b28a4b821b926b8e435701b769df68fb4e84a",
+    "B/train": "fcf394d5bcdac10d6ff09777b6f1bf699c4acb59773c4c225f5a32ef503a165d",
+    "B/validation": "08f33de0a8d367ebf9f53b7b7b972dcdc458b468ebbff7b0255719b615e4f4f6",
+    "B/test": "87d8a18ddb74bae39b8df970deb475de38e4a3c0779054af76c74966419bda63"
+  }
+}

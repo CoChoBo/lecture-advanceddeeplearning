@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "completed_adaptive_tests": 0,
+  "total_adaptive_tests": 20,
+  "baseline_import": [
+    {
+      "dataset": "A",
+      "status": "IMPORTED",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/baselines/xia2023_cnn_transformer/experiments/intra_patient/evaluation"
+    },
+    {
+      "dataset": "B",
+      "status": "IMPORTED",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/baselines/xia2023_cnn_transformer/experiments/inter_patient/evaluation"
+    }
+  ],
+  "synthetic": false
+}

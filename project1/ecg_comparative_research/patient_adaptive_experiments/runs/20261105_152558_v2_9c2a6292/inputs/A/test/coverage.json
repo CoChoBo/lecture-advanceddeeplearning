@@ -1,0 +1,29 @@
+{
+  "original_targets": 14988,
+  "waveform_valid": 14390,
+  "evaluation_beats": 10659,
+  "coverage": 0.7111689351481185,
+  "classes": {
+    "N": 10223,
+    "S": 138,
+    "V": 298
+  },
+  "total_sessions": 273,
+  "initialized_sessions": 113,
+  "patients": 43,
+  "initialized_patients": 42,
+  "excluded_reasons": {
+    "no_consecutive_normal_initialization": 1416,
+    "window_warmup": 1017,
+    "legacy_waveform_failure": 598,
+    "oracle_initialization": 565,
+    "no_post_initialization_full_window": 395,
+    "before_oracle_initialization": 338
+  },
+  "session_boundaries": "record/patient/split/FQ/nonbeat/original-order gap/waveform failure",
+  "fq_removed_target_count": null,
+  "fq_note": "F/Q are outside original N/S/V denominator; adjacent targets are never joined.",
+  "oracle_initialization": true,
+  "input_policy": "offline_legacy_tend",
+  "strict_causal": false
+}

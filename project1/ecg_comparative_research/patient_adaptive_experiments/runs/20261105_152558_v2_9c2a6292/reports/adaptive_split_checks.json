@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "patient_201_202_shared": true,
+  "DS1_DS2_separated": true,
+  "A_signal_intervals_disjoint": true
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "signature": "93aed5817f0bafc966fa019eb2771463598859852df6e4e4ebf3822d5aa5b8d5",
+  "hashes": {
+    "source_reference.json": "fbb9083b6baa74c8c1d329ad3c64b2330b4e6e62a8af8074b421ccb476946d6f",
+    "excluded_beats.csv": "da6adc5c7de5d9a8fcc9f05231e1e086e042aff5a9c928158574b71d423f3bff",
+    "windows_seq10_train.npy": "a9744a376e91bde037f4b4c0a96f81710820f5b184d5a0fdfb1e3cd34470199a",
+    "labels.npy": "5bbf5e96e7f8a0b980e96c416c75990500c505df59f7d686df1d61423aa0e318",
+    "source_indices.npy": "9f5f2c7883ebdd1e6cb8878132f29a2e4fb000c718d53b87ccbdb0852610f799",
+    "windows_seq15_train.npy": "16fe810e8c2d9fe31bb28a5db9a2bdb9e81cf0363097e0c58ff27ed6783b5807",
+    "windows_seq5_train.npy": "3ffa6a72d096b545df102e8982fa91cd6f7b18ea0eb8078576e97e73da6cb1ea",
+    "common_evaluation_ids.csv": "a88aa8e5d0d98660a8e72562256e8d6cd864ffa545cd1d77bb8c077d26da60a9",
+    "rr.npy": "9928d1af567bd1db4c0017fbc0961d71362d0a552736cbf5e07d7596249b24de",
+    "beats.csv": "6216e623e04741befccaf3122c7432dd72ef46ce1e6f7d998f42e230593659e0",
+    "summary.json": "7a0bab5f2596f1eabb915e35a3a025c49ea11fc53f7b925c97a1669331bce1b7"
+  }
+}

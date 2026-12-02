@@ -1,0 +1,39 @@
+{
+  "model": "M0",
+  "cnn_layers": 3,
+  "cnn_channels": [
+    32,
+    64,
+    128
+  ],
+  "cnn_kernel": 5,
+  "cnn_pool_after": [
+    0,
+    1
+  ],
+  "embedding_dim": 128,
+  "mlp": [
+    130,
+    128,
+    3
+  ],
+  "normal_beats": 5,
+  "attention_heads": 0,
+  "attention_layers": 0,
+  "value_readout": "head-averaged weights times original normal embeddings",
+  "learned_value_or_output_projection": false,
+  "dropout_location": "none",
+  "morphology_reference": false,
+  "RR_features": [
+    "RR_ratio_prev",
+    "RR_ratio_normal"
+  ],
+  "initialization": "component seeds: CNN=seed, MLP1=seed+1, MLP2=seed+2, QK=seed+3",
+  "parameter_count": 68739,
+  "common_initial_weights_sha256": "70450617c108d47ddba1d3aefe47e639baa1a3af0d3a91fbcc1effd8fdff6405",
+  "component_initial_hashes": {
+    "CNN": "92e2867f400c68bf026104c720bed8c990480b8171f0c260b806e9f461d2dafb",
+    "MLP_output": "a4829818e1b2c4cb8c367ead0343976ea702a47529b58f932c44bfb6e6b656af",
+    "MLP_all": "38439688d31cf5d835cfd5c400fd599ffaf97d88d805f0e7b8e2e4db854fd613"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "phase1": "/home/jovyan/lecture-advanceddeeplearning/project1/results/ecg_datasets_v1_seed20261105",
+  "manifest_signature": "1627919ccdf2d7672cc2272d17f4590d652d6ca3917a0f4ce64741546d60ce6b",
+  "hashes": {
+    "train": "b26a09d133d2d91ff97775da36a0563daa048dd745bf17235315d8d40cac1c84",
+    "validation": "56e3ea1cbfba766e1858d24479bb2711b7d53b35c0212d623a6c49b493b1fb73",
+    "test": "c79897e7f53dfb84d5af047d6549f7e8ddfb0b8061ecbbdf132319f7e89df9ec"
+  },
+  "read_only": true,
+  "Dataset_A_not_trained": true
+}

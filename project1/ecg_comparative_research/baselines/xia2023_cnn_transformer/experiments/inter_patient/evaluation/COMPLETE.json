@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "identity": {
+    "best_checkpoint_sha256": "2251ddd0cc9b1dd52912d439fd870eddbba7a8f9f334dc78143c0242219c48b4",
+    "test_cache_sha256": "1d05ba78ed4ec0d3508299ba228ad6aebe8abcffe90c39733086405c7e544153",
+    "config_digest": "aa143ccd46c81608c04f2ee8a8690a564d26c13aed73bf66106164bc83fa4c34"
+  },
+  "hashes": {
+    "per_record_metrics.csv": "7e6a275813f8a6a7f6b2d1447c964c3c03badf3c60a295f5edfc63aa4cec08f8",
+    "metrics.json": "603b6876fb2a026fc3d2ed66886c01156eb7113d95e6d4cb43e9eaeb499347f5",
+    "per_class_metrics.csv": "54f396f664dde4bae1b640660885564e39ae08b9f3534046488e7b50bca92bac",
+    "beat_predictions.csv": "f890a4a0f22b3c4b3e1827c901d58054408620c954b6c6cf6438d103f2218954",
+    "confusion_matrix.csv": "548cb6f4de76a17ba8f624671a31899c1c50d57f380ef77f91ff1c76a5740c68"
+  }
+}

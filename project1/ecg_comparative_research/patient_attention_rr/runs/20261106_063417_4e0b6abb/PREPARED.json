@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "rr_clipping_sha256": "4b5458693df52566073198605bdd62a0e690bf9fac8e555c05d0ac95649062ba",
+  "input_hashes": {
+    "train": "d39604d27230c04d7c8954a2336e4db3fbfffe6f27b458b269baf53c55183618",
+    "validation": "53ae552eb2682ec36780b341348e5fb3103ccacdcf3a3d04db934cdf6b37caa2",
+    "test": "f852fa5d74c1bd7c2fcd504fe671da02052c9ab58d6d928692f1d26096cd1d82"
+  }
+}

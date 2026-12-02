@@ -1,0 +1,9 @@
+{
+  "previous_run": null,
+  "reported_sixvector_f1": {
+    "N": 0.971027,
+    "S": 0.101054,
+    "V": 0.866617
+  },
+  "no_unknown_baseline_metrics_fabricated": true
+}

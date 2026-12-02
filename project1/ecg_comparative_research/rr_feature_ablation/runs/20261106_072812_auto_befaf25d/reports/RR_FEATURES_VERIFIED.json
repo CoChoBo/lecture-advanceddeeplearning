@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "same_ids_all_variants": true,
+  "past_only": true,
+  "shapes": {
+    "R0": 2,
+    "R1": 3,
+    "R2": 7
+  },
+  "policy_sha256": "a2222685a13b00945fabf4a709a08bd6150de91dc8a0563c29eb066ac01568e0"
+}

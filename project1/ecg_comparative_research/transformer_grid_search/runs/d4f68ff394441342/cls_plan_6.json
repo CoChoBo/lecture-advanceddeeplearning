@@ -1,0 +1,56 @@
+[
+  {
+    "id": "M3_SEQ15_RR2_DATASET_A_SEED42_CLS",
+    "model": "M3",
+    "sequence_length": 15,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": true,
+    "parent_id": "M3_SEQ15_RR2_DATASET_A_SEED42"
+  },
+  {
+    "id": "M3_SEQ15_RR3_DATASET_A_SEED42_CLS",
+    "model": "M3",
+    "sequence_length": 15,
+    "rr_dim": 3,
+    "dataset": "A",
+    "cls": true,
+    "parent_id": "M3_SEQ15_RR3_DATASET_A_SEED42"
+  },
+  {
+    "id": "M1_SEQ15_RR2_DATASET_A_SEED42_CLS",
+    "model": "M1",
+    "sequence_length": 15,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": true,
+    "parent_id": "M1_SEQ15_RR2_DATASET_A_SEED42"
+  },
+  {
+    "id": "M2_SEQ15_RR1_DATASET_B_SEED42_CLS",
+    "model": "M2",
+    "sequence_length": 15,
+    "rr_dim": 1,
+    "dataset": "B",
+    "cls": true,
+    "parent_id": "M2_SEQ15_RR1_DATASET_B_SEED42"
+  },
+  {
+    "id": "M2_SEQ10_RR3_DATASET_B_SEED42_CLS",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 3,
+    "dataset": "B",
+    "cls": true,
+    "parent_id": "M2_SEQ10_RR3_DATASET_B_SEED42"
+  },
+  {
+    "id": "M2_SEQ10_RR2_DATASET_B_SEED42_CLS",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 2,
+    "dataset": "B",
+    "cls": true,
+    "parent_id": "M2_SEQ10_RR2_DATASET_B_SEED42"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "CNN_exact_AST_match": true,
+  "CNN_source": "patient_adaptive_v2/model.py:SharedCNN",
+  "legacy_preprocessing_source": "patient_adaptive_v2/legacy/preprocessing.py",
+  "legacy_preprocessing_exact_bytes": true,
+  "reuse_notes": [
+    "Existing metrics and checkpoint functions reused",
+    "GPU process gate reordered before CUDA memory context",
+    "Independent oracle sessions; median relative RR and Train-only clipping added"
+  ],
+  "SHA256": {
+    "cnn.py": "807f8b6f5afb9e7605d63229d6d2a00e8d9485cd6eab5013cf81ef7e38b001cd",
+    "core.py": "9754a7e1921e37e92b81dc4e8cdf61b058bb8d5d01d2fc6f51c662cfcfda481c",
+    "statistics.py": "dbfb9342e3314bdca042a8a3e4036b71a78eec9f636ffa29fd056e391732b586",
+    "storage.py": "6d26140fc38b90a32692ca4d2f8bf07c73f9e90566cfbabdc76fcd8ce78f2fcb",
+    "legacy/preprocessing.py": "7ee3969880fededa4487a02ba608c11d7aa38cd7ccf8e77dbf39edfef98afe20",
+    "legacy/utils.py": "d28271995c09152db4fb74cde7cbe80ba21ec5c40603fdafa42681b7dbe4eed8"
+  }
+}

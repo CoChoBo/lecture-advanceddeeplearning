@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "signature": "44463360e775fb80b430c359f37c0a950dcfa49e4e79f4f7bf0ecf4f05567a1d",
+  "hashes": {
+    "source_reference.json": "2a9c1df40a209abb655bdea47614a6b173dc75776ac612531f14ee19e44297d3",
+    "excluded_beats.csv": "30d1f71388f34ed756dd4bce36139683b67926be83ba33ee4d91502985712b8f",
+    "evaluation_ids.csv": "54854da35146a90bbcc2639b1a8869dab4dce672afc16bbb3dd8d5f947bb2edb",
+    "patient_coverage.csv": "5e234238bdbaec8337479b5798991d48f2385e3e7303f5102ad40af04f5794de",
+    "coverage.json": "a6150d8fae2a48bb0fdc0584a62ecc04f55ace5317a008a1bfd62970e2c415b2",
+    "sessions.json": "82f6c6220a864c49d89eaa8feac6f79a38cb9f9bb09a62bfd66f04098ef3297b",
+    "beats.csv": "98bb310f3f3bda891244aa6e6215a874b2e3f1d5ec55b4eb91ec899765e72c43"
+  }
+}

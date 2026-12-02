@@ -1,0 +1,23 @@
+{
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "baseline_parameters": 517251,
+  "parameters": 517507,
+  "parameter_increase": 256,
+  "parameter_increase_percent": 0.049492412774454486,
+  "shared_cnn_calls": 1,
+  "center_index": 2,
+  "interface_max_abs_diff": 0.0,
+  "center_direct_gradient_norm": 0.03758714720606804,
+  "transformer_token_gradient_l1": [
+    0.7137409448623657,
+    0.6871966123580933,
+    0.7223060727119446,
+    0.7512809038162231,
+    0.6789668202400208
+  ],
+  "forward_pass": true,
+  "concat_order": true,
+  "gradient_pass": true,
+  "optimizer_steps": 0
+}

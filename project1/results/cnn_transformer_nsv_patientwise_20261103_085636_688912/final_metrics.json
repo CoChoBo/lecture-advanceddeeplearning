@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.9346388975235727,
+  "macro_precision": 0.6270841765558703,
+  "macro_recall": 0.6718751874206211,
+  "macro_f1": 0.646232770593547,
+  "weighted_f1": 0.9314763958612752,
+  "supported_classes_macro_f1": 0.646232770593547,
+  "macro_policy": "fixed active classes, zero_division=0; unsupported class table entries are undefined",
+  "test_support": {
+    "N": 43372,
+    "S": 1827,
+    "V": 3056
+  },
+  "best_epoch": 12,
+  "best_validation_macro_f1": 0.8774080174712829,
+  "test_weighted_loss": 3.543001582545783,
+  "test_samples": 48255,
+  "config_signature": "96ba8751e9023dc119574706c0e7ac7f78e51e94d46078adfd07244cfdd44999"
+}

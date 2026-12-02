@@ -1,0 +1,10 @@
+{
+  "exact_10past_3future_indices": true,
+  "current_intervals_excluded": true,
+  "all_record_boundaries": true,
+  "missing_baseline_explicit": true,
+  "raw_seconds_before_ratios": true,
+  "no_cross_record_state": true,
+  "training_only_relative_normalization": true,
+  "constant_feature_safe": true
+}

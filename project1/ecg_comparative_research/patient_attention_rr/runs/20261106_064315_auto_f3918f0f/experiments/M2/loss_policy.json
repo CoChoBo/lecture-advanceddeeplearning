@@ -1,0 +1,8 @@
+{
+  "train_only_class_weights": [
+    0.3454878032207489,
+    54.22563934326172,
+    11.480998992919922
+  ],
+  "reduction": "sum(weight_i*CE_i)/sum(weight_i) per batch; original-beat unweighted evaluation metrics"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "epochs": 300,
+  "best_macro_f1": 0.4824036517489165,
+  "config_digest": "aa143ccd46c81608c04f2ee8a8690a564d26c13aed73bf66106164bc83fa4c34",
+  "best_checkpoint_sha256": "2251ddd0cc9b1dd52912d439fd870eddbba7a8f9f334dc78143c0242219c48b4",
+  "last_checkpoint_sha256": "55c895a5e59b784cc73f7b34fb798f809811fff6080ee8e6371807b875450c60",
+  "training_wall_seconds": 1701.980385042727,
+  "parameter_count": 366356,
+  "initial_weights_digest": "19011ccbdb1047c34cbce191176a058d6f311d5e0631d8441900441ff4ac7895",
+  "train_unique_beats": 38128,
+  "train_windows": 11134,
+  "validation_unique_beats": 7972,
+  "validation_windows": 576
+}

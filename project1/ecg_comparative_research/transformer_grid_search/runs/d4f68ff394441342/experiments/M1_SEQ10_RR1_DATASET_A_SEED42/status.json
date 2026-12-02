@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETED",
+  "signature": "6c2c7c8fde5591951a309af74c92331c63e309ffd4540fccc77a000decef445f",
+  "epochs": 10,
+  "max_epochs": 10,
+  "early_stopping": false,
+  "early_stopping_patience": 10,
+  "stop_reason": "max_epochs",
+  "best_epoch": 7,
+  "best_checkpoint_sha256": "450b0747ada948ce2a29b6193c1a6dfa6d7c2080c67c8b7708a4da4f15cbc628",
+  "validation_macro_f1": 0.9556656816012019,
+  "validation_S_f1": 0.8932038834951456,
+  "validation_V_f1": 0.9772036474164134,
+  "parameter_count": 282243,
+  "training_seconds": 221.3727353196591,
+  "micro_batch_size": 16,
+  "effective_batch_size": 16,
+  "amp": false,
+  "unique_training_beats": 56727,
+  "training_windows": 17979
+}

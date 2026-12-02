@@ -1,0 +1,24 @@
+{
+  "fitted_split": "train",
+  "fitted_beats": 31722,
+  "epsilon_seconds": 1e-06,
+  "quantiles": [
+    0.001,
+    0.999
+  ],
+  "normal_RR": "median of four intervals strictly between the initial five N beats",
+  "features": [
+    "RR_ratio_prev",
+    "RR_ratio_normal"
+  ],
+  "lower": [
+    0.4002341366501302,
+    0.4256990893656816
+  ],
+  "upper": [
+    2.852269847610226,
+    2.114804097564331
+  ],
+  "train_raw_ratios_sha256": "e18b59ca31a815a1b37daf06baa7631c5d23668762e1bd802fe8310aec648a6d",
+  "train_ids_sha256": "97018aba1da220da16a785c94cb2b8c3134bdb82e72a3924a9d3043c8061b4e0"
+}

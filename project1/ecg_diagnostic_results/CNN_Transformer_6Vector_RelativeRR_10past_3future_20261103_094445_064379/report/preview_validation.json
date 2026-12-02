@@ -1,0 +1,119 @@
+{
+  "samples": [
+    {
+      "test_index": 41215,
+      "sample_id": "232_182261_TrueS_PredN",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/232_182261_TrueS_PredN.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 18959,
+      "sample_id": "202_267880_TrueS_PredV",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/202_267880_TrueS_PredV.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 46845,
+      "sample_id": "234_312605_TrueS_PredS",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/234_312605_TrueS_PredS.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 24582,
+      "sample_id": "212_369225_TrueN_PredN",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/212_369225_TrueN_PredN.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 35740,
+      "sample_id": "222_316882_TrueN_PredS",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/222_316882_TrueN_PredS.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 36687,
+      "sample_id": "222_556284_TrueN_PredV",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/222_556284_TrueN_PredV.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 17744,
+      "sample_id": "200_509493_TrueV_PredN",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/200_509493_TrueV_PredN.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 30174,
+      "sample_id": "219_33245_TrueV_PredS",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/219_33245_TrueV_PredS.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 27857,
+      "sample_id": "214_12666_TrueV_PredV",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/214_12666_TrueV_PredV.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 42749,
+      "sample_id": "233_54611_TrueN_PredN",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/233_54611_TrueN_PredN.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 30290,
+      "sample_id": "219_67708_TrueN_PredN",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/219_67708_TrueN_PredN.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    },
+    {
+      "test_index": 21971,
+      "sample_id": "210_391610_TrueN_PredN",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_diagnostic_results/CNN_Transformer_6Vector_RelativeRR_10past_3future_20261103_094445_064379/preview_png/210_391610_TrueN_PredN.png",
+      "annotation_matches": true,
+      "center_index": 2,
+      "rpeak_crop_index": 90,
+      "time_axis_aligned": true
+    }
+  ],
+  "validated": 12,
+  "full_png_generation_started": false,
+  "elapsed_seconds": 5.7856918098405,
+  "estimated_full_render_hours": 6.156609721922238,
+  "estimated_individual_png_GiB": 12.611998115899041,
+  "free_disk_GiB": 48.02128219604492,
+  "note": "Machine correspondence checks passed; inspect preview images visually before full generation."
+}

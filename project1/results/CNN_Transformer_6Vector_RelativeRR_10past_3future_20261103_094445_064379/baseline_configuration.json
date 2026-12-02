@@ -1,0 +1,233 @@
+{
+  "active_classes": [
+    "N",
+    "S",
+    "V"
+  ],
+  "all_classes": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "aami_mapping": {
+    "N": [
+      "N",
+      "L",
+      "R",
+      "e",
+      "j"
+    ],
+    "S": [
+      "A",
+      "a",
+      "J",
+      "S"
+    ],
+    "V": [
+      "V",
+      "E"
+    ],
+    "F": [
+      "F"
+    ],
+    "Q": [
+      "/",
+      "f",
+      "Q"
+    ]
+  },
+  "settings": {
+    "seed": 42,
+    "sequence_length": 5,
+    "embedding_dim": 128,
+    "rr_dim": 2,
+    "encoder_layers": 2,
+    "attention_heads": 4,
+    "feedforward_dim": 256,
+    "dropout": 0.1,
+    "batch_size": 128,
+    "epochs": 30,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "patience": 6,
+    "gradient_clip": 1.0,
+    "use_amp": false,
+    "num_workers": 0,
+    "validation_patients": 4,
+    "split_candidates": 3000,
+    "context_policy": "active_only",
+    "normalization": "train_record_beats_global_zscore",
+    "loss": "train_center_count_inverse_frequency_weighted_CE",
+    "augmentation": false
+  },
+  "effective_precision": "fp32",
+  "split": {
+    "protocol": "DS1 minus 201; DS2 unchanged; validation from remaining DS1",
+    "seed": 42,
+    "records": {
+      "train": [
+        "101",
+        "106",
+        "108",
+        "109",
+        "112",
+        "114",
+        "118",
+        "119",
+        "122",
+        "124",
+        "203",
+        "205",
+        "207",
+        "208",
+        "209",
+        "215",
+        "230"
+      ],
+      "validation": [
+        "115",
+        "116",
+        "220",
+        "223"
+      ],
+      "test": [
+        "100",
+        "103",
+        "105",
+        "111",
+        "113",
+        "117",
+        "121",
+        "123",
+        "200",
+        "202",
+        "210",
+        "212",
+        "213",
+        "214",
+        "219",
+        "221",
+        "222",
+        "228",
+        "231",
+        "232",
+        "233",
+        "234"
+      ]
+    },
+    "patients": {
+      "train": [
+        "p101",
+        "p106",
+        "p108",
+        "p109",
+        "p112",
+        "p114",
+        "p118",
+        "p119",
+        "p122",
+        "p124",
+        "p203",
+        "p205",
+        "p207",
+        "p208",
+        "p209",
+        "p215",
+        "p230"
+      ],
+      "validation": [
+        "p115",
+        "p116",
+        "p220",
+        "p223"
+      ],
+      "test": [
+        "p100",
+        "p103",
+        "p105",
+        "p111",
+        "p113",
+        "p117",
+        "p121",
+        "p123",
+        "p200",
+        "p201_202",
+        "p210",
+        "p212",
+        "p213",
+        "p214",
+        "p219",
+        "p221",
+        "p222",
+        "p228",
+        "p231",
+        "p232",
+        "p233",
+        "p234"
+      ]
+    },
+    "excluded_records": [
+      "201"
+    ],
+    "standard_excluded_paced_records": [
+      "102",
+      "104",
+      "107",
+      "217"
+    ],
+    "validation_selection": "train-pool class count balance only; no test metrics",
+    "validation_candidate_score": 0.009087924030818734
+  },
+  "normalization": {
+    "wave_mean": -0.352678577492265,
+    "wave_std": 0.4997891550805121,
+    "rr_mean": [
+      0.7665299773216248,
+      0.7665320634841919
+    ],
+    "rr_std": [
+      0.549148440361023,
+      0.5491434335708618
+    ],
+    "fit_records": [
+      "101",
+      "106",
+      "108",
+      "109",
+      "112",
+      "114",
+      "118",
+      "119",
+      "122",
+      "124",
+      "203",
+      "205",
+      "207",
+      "208",
+      "209",
+      "215",
+      "230"
+    ]
+  },
+  "class_weights": [
+    0.3642283378487571,
+    19.98695878977569,
+    4.891484744031661
+  ],
+  "processed_npz": "/home/jovyan/lecture-advanceddeeplearning/project1/data/processed/mitdb_beats_aami_singlelead_0p25_0p45.npz",
+  "metadata_csv": "/home/jovyan/lecture-advanceddeeplearning/project1/data/processed/mitdb_beats_aami_singlelead_0p25_0p45.metadata.csv",
+  "input_length": 252,
+  "target_samples": {
+    "train": 38315,
+    "validation": 8938,
+    "test": 48255
+  },
+  "torch": "2.11.0+cu128",
+  "python": "3.13.15 | packaged by conda-forge | (main, Aug 10 2026, 13:05:01) [GCC 14.4.0]",
+  "device": "cuda",
+  "gpu": "NVIDIA RTX 5000 Ada Generation",
+  "protocol_note": "Patient-disjoint DS1/DS2 variant; 201 removed; DS2 unchanged",
+  "context_note": "active_only excludes windows containing inactive classes; all_aami permits unlabeled context"
+}

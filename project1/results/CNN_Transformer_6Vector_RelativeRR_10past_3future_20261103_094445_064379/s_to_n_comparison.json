@@ -1,0 +1,12 @@
+{
+  "new_S_to_N_count": 947,
+  "new_S_support": 1827,
+  "new_S_to_N_rate": 0.518336070060208,
+  "old_S_to_N_count": null,
+  "old_S_support": null,
+  "old_S_to_N_rate": null,
+  "S_to_N_count_reduction": null,
+  "S_to_N_rate_reduction": null,
+  "previous_run": null,
+  "previous_available": false
+}

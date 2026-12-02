@@ -1,0 +1,160 @@
+{
+  "rule": "Train class counts and Validation-only descriptive comparisons; no Test score used for architecture/hyperparameter choice",
+  "sources": {
+    "ecg_grid_analysis_20261105_144800\\d4f68ff394441342\\reports\\grid_results_36.csv": "9ad3c23d0717d0b3c338ad40ecf045454766734f7d03e2daec198b6e16314f55",
+    "ecg_grid_analysis_20261105_144800\\d4f68ff394441342\\reports\\selected_top6.json": "0c23116db9327d8a28c175d01e982ae1edfb0ef285a26bf8bf0a186f5a4fc260",
+    "ecg_grid_analysis_20261105_144800\\d4f68ff394441342\\full_config.json": "81cc6986754785b81c298830e326d59c4343f3bcf9f7060b77a105550a6fac05"
+  },
+  "validation_model_means": [
+    {
+      "dataset": "A",
+      "model": "M1",
+      "validation_macro_f1": 0.966792754933605,
+      "validation_S_f1": 0.9276191594061508,
+      "training_seconds": 270.15182147842523
+    },
+    {
+      "dataset": "A",
+      "model": "M2",
+      "validation_macro_f1": 0.9639802094408089,
+      "validation_S_f1": 0.9171790697177445,
+      "training_seconds": 148.09855263819918
+    },
+    {
+      "dataset": "A",
+      "model": "M3",
+      "validation_macro_f1": 0.9627291163132782,
+      "validation_S_f1": 0.9159283663364302,
+      "training_seconds": 140.4167091449102
+    },
+    {
+      "dataset": "B",
+      "model": "M1",
+      "validation_macro_f1": 0.4143445104150439,
+      "validation_S_f1": 0.06844069754824049,
+      "training_seconds": 153.9066564856718
+    },
+    {
+      "dataset": "B",
+      "model": "M2",
+      "validation_macro_f1": 0.5319868189727607,
+      "validation_S_f1": 0.27265933328457337,
+      "training_seconds": 84.13335117371753
+    },
+    {
+      "dataset": "B",
+      "model": "M3",
+      "validation_macro_f1": 0.47160893257899056,
+      "validation_S_f1": 0.24554916552905115,
+      "training_seconds": 78.4548706902812
+    }
+  ],
+  "validation_sequence_means": [
+    {
+      "dataset": "A",
+      "sequence_length": 10,
+      "validation_macro_f1": 0.9527414869215564,
+      "validation_S_f1": 0.8898566805407595,
+      "training_seconds": 175.98303752464966
+    },
+    {
+      "dataset": "A",
+      "sequence_length": 15,
+      "validation_macro_f1": 0.9762599002035718,
+      "validation_S_f1": 0.9506277164327908,
+      "training_seconds": 196.4616846497067
+    },
+    {
+      "dataset": "B",
+      "sequence_length": 10,
+      "validation_macro_f1": 0.46160837823976475,
+      "validation_S_f1": 0.1726699188449988,
+      "training_seconds": 101.15256020240486
+    },
+    {
+      "dataset": "B",
+      "sequence_length": 15,
+      "validation_macro_f1": 0.48368512973809874,
+      "validation_S_f1": 0.21842954539624454,
+      "training_seconds": 109.84402536404215
+    }
+  ],
+  "validation_RR_means": [
+    {
+      "dataset": "A",
+      "rr_dim": 1,
+      "validation_macro_f1": 0.9575490754982171,
+      "validation_S_f1": 0.9021894301964984,
+      "training_seconds": 187.38984740898013
+    },
+    {
+      "dataset": "A",
+      "rr_dim": 2,
+      "validation_macro_f1": 0.9677823834917647,
+      "validation_S_f1": 0.9287740100765348,
+      "training_seconds": 183.80151418751726
+    },
+    {
+      "dataset": "A",
+      "rr_dim": 3,
+      "validation_macro_f1": 0.9681706216977103,
+      "validation_S_f1": 0.9297631551872921,
+      "training_seconds": 187.47572166503718
+    },
+    {
+      "dataset": "B",
+      "rr_dim": 1,
+      "validation_macro_f1": 0.502275050053493,
+      "validation_S_f1": 0.22331829846834636,
+      "training_seconds": 108.33496146990608
+    },
+    {
+      "dataset": "B",
+      "rr_dim": 2,
+      "validation_macro_f1": 0.45490120517093774,
+      "validation_S_f1": 0.17095265565483295,
+      "training_seconds": 100.67248958054309
+    },
+    {
+      "dataset": "B",
+      "rr_dim": 3,
+      "validation_macro_f1": 0.46076400674236434,
+      "validation_S_f1": 0.1923782422386857,
+      "training_seconds": 107.48742729922135
+    }
+  ],
+  "train_counts": {
+    "A": {
+      "N": 52692,
+      "S": 1453,
+      "V": 2582
+    },
+    "B": {
+      "N": 30503,
+      "S": 367,
+      "V": 1695
+    }
+  },
+  "choices": {
+    "cnn_channels": [
+      32,
+      64,
+      128
+    ],
+    "window_size": 15,
+    "normal_init_beats": 5,
+    "RR": "previous only plus prescribed prototype-relative RR",
+    "add_CLS": false,
+    "class_weights": "inverse_frequency_from_adaptive_Train_only",
+    "max_epochs": 100,
+    "early_stopping_patience": 15,
+    "tbptt_steps": 32
+  },
+  "limitations": [
+    "Grid Seq2Seq bidirectional context differs from causal-to-current adaptive last-beat windows.",
+    "Grid M2 has an intra-beat Transformer; adaptive shared CNN uses pooling, so only Conv count/channel design is reused.",
+    "15-vs10 and 3-vs5 evidence is from single-seed short-budget grid; no new causal benefit is established.",
+    "Inverse-frequency weighting is a predeclared response to Train imbalance, not a tested grid winner.",
+    "Test values in the analysis are final descriptive reporting only."
+  ]
+}

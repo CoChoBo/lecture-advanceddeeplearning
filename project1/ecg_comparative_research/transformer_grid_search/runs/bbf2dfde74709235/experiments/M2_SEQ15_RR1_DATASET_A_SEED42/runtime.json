@@ -1,0 +1,4 @@
+{
+  "micro_batch_size": 16,
+  "effective_batch_size": 16
+}

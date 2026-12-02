@@ -1,0 +1,13 @@
+{
+  "signature": "cb1d4d208b21b9fcd7547be99a5a299f7c222d84f67539cd9c31989c78eba3ef",
+  "hashes": {
+    "excluded_preprocessing.csv": "abdc0d1b83b1eccf43cad40b88c96a6f876a2704c28c71b353f4780222ef66c4",
+    "input_manifest.csv": "4b0c03bba6f5883f2e7f9ce79eae0cae0a535c0a61fb6920778c8f901cec47da",
+    "labels.npy": "0c9918a7b53d5f49d8b7569c3ade9c4db0f60e691479b7dcc48ae02a8423a6a6",
+    "rr.npy": "9d7e717f7e881bc1ea19c7e44c38665fd8168ca1a50cc46e7588cf0ea58e996e",
+    "summary.json": "c18b8df32dfd4f75291613fb5ac41c36419e95c9cd06212dc16cfed1b8b0d120",
+    "waves.npy": "849ca30bf957e3b9b68dc8c8bee50676f24118d4d6ef4477930aec75bc594103",
+    "windows.npy": "a1f6b64f75da9048259ed55ead2837186f5f792f14234e6c6dc4b87b2cdaf994"
+  },
+  "status": "PASS"
+}

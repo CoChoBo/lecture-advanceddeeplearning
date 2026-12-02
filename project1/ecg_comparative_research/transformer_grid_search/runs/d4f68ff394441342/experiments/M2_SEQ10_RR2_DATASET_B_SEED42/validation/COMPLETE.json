@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "hashes": {
+    "per_record_metrics.csv": "2b7363b656f1c4b9524a2a0e2d1171618c6c963088b3ff61dce378b17b82b9e4",
+    "roc_pr_curve_S.csv": "e4cf5776126a09a64b26739dd437ee939271bef6bf095b3857d7b12912edff7c",
+    "metrics.json": "420cf8e7087bc2846302896ceff52094402b15f124f2ba36f6b186230b13f206",
+    "one_vs_rest_metrics.csv": "e75d9199ae8c7bd165ba0f22b8b35adc2806e0f7ecac280d35246d0d9a565d38",
+    "classification_report.csv": "e75d9199ae8c7bd165ba0f22b8b35adc2806e0f7ecac280d35246d0d9a565d38",
+    "roc_pr_curve_micro.csv": "f250326b5dbb637262858826866556daed3f561f41624bcb85860e4e6ba220a0",
+    "per_patient_extended_metrics.csv": "65eadfb7909ab9616d831b17bdac567bed836effb138587b1c668485c211923e",
+    "roc_pr_curve_N.csv": "532b7bbe02389d74c32f481e202f575e8326e142bc8ca19769a7555151c9c210",
+    "per_record_extended_metrics.csv": "c6909c136a43b220b3d14b0d331c07f24c41ad0e46459d0052cc8ce89928397e",
+    "overall_metrics.csv": "5c7a146877e1f2a3431e593e7f30344090da9ba27d9b503e5ac7f6912d2535db",
+    "confusion_matrix_normalized_true.csv": "4849baa3373a8514e59db2a041177bb9feeb7f0207c2e05c39ae92911bc8e307",
+    "beat_predictions.csv": "6d982f884fd24cdf44efe1f898a671aebbb4f35aa98b31bf76a75b34515a4090",
+    "undefined_metrics.csv": "3278216d61d64c00bf975609490bb8dc8820c01565e95cd93e94bf41bd061414",
+    "roc_pr_curves.png": "b2ae01be61301e664b72e39364c045a9d8fa1524e2df457fdac44165b5c5df38",
+    "confusion_matrix.csv": "34fdf11a6d8a248d6c4d3f2bcd0fcdfd7452738d87c7201cf70f8e2d37195334",
+    "confusion_matrix_normalized_predicted.csv": "a084f58616a57ee90f710c162b15b9d79aa57fef2f7dbf9671e610262c5d05be",
+    "roc_pr_curve_V.csv": "f1ce444609be0630c6e779f1441576176a275eb912e71671284114468bba648b"
+  }
+}

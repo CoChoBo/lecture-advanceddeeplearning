@@ -1,0 +1,35 @@
+{
+  "model": "R0",
+  "cnn_layers": 3,
+  "cnn_channels": [
+    32,
+    64,
+    128
+  ],
+  "cnn_kernel": 5,
+  "cnn_pool_after": [
+    0,
+    1
+  ],
+  "embedding_dim": 128,
+  "normal_beats": 5,
+  "prototype": "mean",
+  "mlp": [
+    514,
+    128,
+    3
+  ],
+  "dropout": 0.0,
+  "RR_features": [
+    "rr_ratio_prev",
+    "rr_ratio_normal"
+  ],
+  "parameter_count": 117891,
+  "initialization": "same existing M1 seeds: CNN=seed, first Linear=seed+1, output Linear=seed+2; first-layer shapes differ",
+  "common_initial_weights_sha256": "fe20853690fbe3ee21ab764360f34983ee2e2598eaec25dd211a4ca482f03b92",
+  "component_initial_hashes": {
+    "CNN": "92e2867f400c68bf026104c720bed8c990480b8171f0c260b806e9f461d2dafb",
+    "MLP_output": "a4829818e1b2c4cb8c367ead0343976ea702a47529b58f932c44bfb6e6b656af",
+    "MLP_all": "fd255cb7171b01dd63f79f766b7097998712b1b44538faba04bd3a5b01cfd234"
+  }
+}

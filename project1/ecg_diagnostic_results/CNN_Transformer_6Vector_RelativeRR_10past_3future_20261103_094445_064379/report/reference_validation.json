@@ -1,0 +1,37 @@
+{
+  "exact_test_mapping": true,
+  "class_metrics": {
+    "accuracy": 0.921831934514558,
+    "macro_precision": 0.6529683526706122,
+    "macro_recall": 0.707271704887611,
+    "macro_f1": 0.67677401247576,
+    "weighted_f1": 0.9281805399763773,
+    "test_samples": 48255,
+    "test_support": {
+      "N": 43372,
+      "S": 1827,
+      "V": 3056
+    }
+  },
+  "failures": [],
+  "S_approximate_reference": {
+    "Precision": 0.1567,
+    "Recall": 0.22,
+    "F1": 0.183
+  },
+  "execution_context": {
+    "current_device": "cuda",
+    "saved_device": "cuda",
+    "current_torch": "2.11.0+cu128",
+    "saved_torch": "2.11.0+cu128"
+  },
+  "original_training_source_hashes": "not recorded by original experiment; verify saved beat IDs/labels and scores instead",
+  "saved_prediction_mismatches": 0,
+  "S_reference_differences": {
+    "Precision": -3.59314107560571e-05,
+    "Recall": 3.284072249590264e-05,
+    "F1": 1.8438424766675787e-05
+  },
+  "reproduction_confirmed": true,
+  "input_files_unchanged_so_far": true
+}

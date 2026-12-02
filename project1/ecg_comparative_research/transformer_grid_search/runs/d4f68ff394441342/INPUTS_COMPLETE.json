@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "input_hashes": {
+    "A/train": "dd16826d3a2fa032d616517a1412061820c0de0d37c72edade5cde8d66d651d1",
+    "A/validation": "8616f478799d5486e3e7a9d4e6f6a06f63a2096eae8884d1d24d170385f07205",
+    "A/test": "40c9dd407cc8b5e5dc61a0b36e908c8c04aa5249cb22e640163cd3954be1ac08",
+    "B/train": "b2ac785b0c6794b2ff476e2e12b4c14a1e9dd6271b31079db81777809af22801",
+    "B/validation": "da1f58adbc3a708af3c1f6e6c828aa637b23d5f1410d50ad38f7369386d5fff8",
+    "B/test": "b9597d9f29cab2b6a45efb98b6092f5d902cd146488c500dcdfb02772a48465d"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "xia_auto_run_v1",
+  "config": {
+    "seed": 20261105,
+    "device": "cuda",
+    "minimum_free_gpu_MiB": 1024,
+    "cpu_threads": 2,
+    "epochs": 300,
+    "batch_size": 16,
+    "sequence_length": 15,
+    "training_stride": 3,
+    "evaluation_stride": 15,
+    "head_dim": 37,
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "rmsprop_alpha": 0.9,
+    "rmsprop_epsilon": 1e-07,
+    "focal_alpha": 0.25,
+    "focal_gamma": 2.0,
+    "preprocessing": {
+      "version": "tangent_tend_v1",
+      "beat_length": 280,
+      "rr_unit": "seconds",
+      "amplitude_normalization": "none_raw_mV",
+      "interpolation": "linear_endpoint_inclusive",
+      "detection_smoothing_seconds": 0.012,
+      "t_search_start_seconds": 0.12,
+      "t_search_max_seconds": 0.6,
+      "t_search_rr_fraction": 0.75,
+      "t_min_amplitude_mV": 0.01
+    }
+  },
+  "package_versions": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "wfdb": "4.3.1",
+    "matplotlib": "3.11.1"
+  },
+  "manifest_signature": "1627919ccdf2d7672cc2272d17f4590d652d6ca3917a0f4ce64741546d60ce6b",
+  "source_text_hashes": {
+    "__init__.py": "49dc6fd020a89e240a2929b9b1f102a05bb14cd018d6d32177cd6ddd8f7e6a98",
+    "model.py": "9960a08e26fd9cb204aa6a56da157c2d96037ffbe16c61f261d77f5f357ae86a",
+    "preprocessing.py": "3eb7319aac2e5ebf78e9e56d12a9d758a4b6c4e4ee970c971de7d75f7f97a71e",
+    "dataset.py": "b5e556b071bf2d29dc7ed3f36148c2fbb574e5f847cc278d01c9d651a8843e7e",
+    "train.py": "d313bc448367ae8a05124eb174efbda22c2f8265be06320998b93c223f93d871",
+    "evaluate.py": "37901c74ae24762fc344fcdb0e2adfad50e2d70fd511211006d8bbc9fc1f0094",
+    "report.py": "222e74ab1c15915a90cafdc18e407bc6b4302c28c15c632df0d18658847e2113",
+    "utils.py": "42ae08431c028dba2fc83cfeb342726c30a534554492abfc22fde233908b68ff"
+  }
+}

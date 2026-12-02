@@ -1,0 +1,9 @@
+
+# Large data and experiment artifacts
+/data/
+/results/
+/ecg_diagnostic_results/
+/ecg_comparative_research/
+*.zip
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,6 @@
+{
+  "status": "INTERRUPTED",
+  "epoch": 16,
+  "micro_batch_size": 16,
+  "error": "KeyboardInterrupt; rerun the same command to resume"
+}

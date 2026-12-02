@@ -1,0 +1,63 @@
+{
+  "accuracy": 0.9692842251563586,
+  "macro_precision": 0.8950951040149658,
+  "macro_recall": 0.8126707476078892,
+  "macro_f1": 0.8495989588333305,
+  "weighted_f1": 0.9679214308342414,
+  "mean_one_vs_rest_accuracy": 0.9795228167709057,
+  "per_class": {
+    "N": {
+      "precision": 0.9771224443262142,
+      "recall": 0.9917457378693204,
+      "f1": 0.9843797856049004,
+      "support": 12963,
+      "specificity": 0.7890679747722494,
+      "one_vs_rest_accuracy": 0.9716469770674079
+    },
+    "S": {
+      "precision": 0.7816091954022989,
+      "recall": 0.6112359550561798,
+      "f1": 0.6860025220680959,
+      "support": 445,
+      "specificity": 0.9945500179275726,
+      "one_vs_rest_accuracy": 0.9826963168867269
+    },
+    "V": {
+      "precision": 0.9265536723163842,
+      "recall": 0.835030549898167,
+      "f1": 0.8784145688269952,
+      "support": 982,
+      "specificity": 0.9951521479713604,
+      "one_vs_rest_accuracy": 0.9842251563585823
+    }
+  },
+  "confusion_matrix": [
+    [
+      12856,
+      74,
+      33
+    ],
+    [
+      141,
+      272,
+      32
+    ],
+    [
+      160,
+      2,
+      820
+    ]
+  ],
+  "total": 14390,
+  "loss": 0.025937873870134354,
+  "inference_wall_seconds": 0.20286961924284697,
+  "inference_seconds_per_beat": 1.4097958251761429e-05,
+  "max_prediction_votes": 1,
+  "experiment_id": "XIA2023_INTRA_BASELINE",
+  "best_epoch": 92,
+  "parameter_count": 366356,
+  "training_wall_seconds": 2677.6218672255054,
+  "phase1_test_targets": 14988,
+  "preprocessing_excluded_test_beats": 598,
+  "evaluation_coverage": 0.9601014144649053
+}

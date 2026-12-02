@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "signature": "d9baee19928e714d34fecd66e1e158dbea907a14be62d53e67daf39bd86f6ae3",
+  "epochs": 28,
+  "best_epoch": 21,
+  "best_validation_macro_f1": 0.5768126266652028,
+  "parameter_count": 118019,
+  "training_seconds": 83.1478406349197,
+  "phase": "main",
+  "common_initial_weights_sha256": "8d9b728ca9ed76ee0d41f199bca8e352bfb7107458d165cc8cdb0f70c1d42d41",
+  "diagnostics": null
+}

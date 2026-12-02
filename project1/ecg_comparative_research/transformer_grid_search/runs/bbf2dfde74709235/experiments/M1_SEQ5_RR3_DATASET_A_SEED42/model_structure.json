@@ -1,0 +1,16 @@
+{
+  "model": "M1",
+  "conv_layers": 0,
+  "pool_layers": 0,
+  "cnn_kernel": null,
+  "intra_token_count": 280,
+  "embedding_dim": 128,
+  "heads": 8,
+  "intra_layers": 1,
+  "inter_layers": 1,
+  "ffn_dim": 256,
+  "rr_dim": 3,
+  "sequence_length": 5,
+  "cls": false,
+  "parameter_count": 282499
+}

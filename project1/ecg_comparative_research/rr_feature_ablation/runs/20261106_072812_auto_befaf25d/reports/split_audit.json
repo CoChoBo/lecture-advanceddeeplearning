@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "phase1_dir": "/home/jovyan/lecture-advanceddeeplearning/project1/results/ecg_datasets_v1_seed20261105",
+  "raw_dir": "/home/jovyan/lecture-advanceddeeplearning/project1/data/mitdb",
+  "manifest_signature": "1627919ccdf2d7672cc2272d17f4590d652d6ca3917a0f4ce64741546d60ce6b",
+  "split_statistics": [
+    {
+      "dataset": "A",
+      "split": "train",
+      "patients": 43,
+      "records": 44,
+      "total": 69896,
+      "N": 63129,
+      "S": 1943,
+      "V": 4824
+    },
+    {
+      "dataset": "A",
+      "split": "validation",
+      "patients": 43,
+      "records": 44,
+      "total": 14942,
+      "N": 13491,
+      "S": 369,
+      "V": 1082
+    },
+    {
+      "dataset": "A",
+      "split": "test",
+      "patients": 43,
+      "records": 44,
+      "total": 14988,
+      "N": 13428,
+      "S": 462,
+      "V": 1098
+    },
+    {
+      "dataset": "B",
+      "split": "train",
+      "patients": 17,
+      "records": 17,
+      "total": 40498,
+      "N": 36615,
+      "S": 519,
+      "V": 3364
+    },
+    {
+      "dataset": "B",
+      "split": "validation",
+      "patients": 4,
+      "records": 4,
+      "total": 8139,
+      "N": 7616,
+      "S": 297,
+      "V": 226
+    },
+    {
+      "dataset": "B",
+      "split": "test",
+      "patients": 22,
+      "records": 22,
+      "total": 49317,
+      "N": 44259,
+      "S": 1837,
+      "V": 3221
+    }
+  ],
+  "source_files_verified": 144,
+  "read_only": true
+}

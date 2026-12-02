@@ -1,0 +1,5 @@
+{
+  "model": "R2",
+  "selection": "Validation Macro-F1 only",
+  "test_not_used": true
+}

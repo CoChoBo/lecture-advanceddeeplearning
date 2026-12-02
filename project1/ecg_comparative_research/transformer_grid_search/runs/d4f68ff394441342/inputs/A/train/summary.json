@@ -1,0 +1,17 @@
+{
+  "original_targets": 69896,
+  "waveform_valid_beats": 65632,
+  "common_valid_beats": 56727,
+  "excluded_beats": 13169,
+  "coverage": 0.8115915073823967,
+  "common_ids_sha256": "a88aa8e5d0d98660a8e72562256e8d6cd864ffa545cd1d77bb8c077d26da60a9",
+  "classes": {
+    "N": 52692,
+    "S": 1453,
+    "V": 2582
+  },
+  "exclusion_reasons": {
+    "insufficient_10_previous_RR_in_same_original_segment": 8905,
+    "existing_Xia_waveform_preprocessing_exclusion": 4264
+  }
+}

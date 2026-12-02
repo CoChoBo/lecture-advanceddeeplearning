@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "source_144_files_unchanged",
+      "passed": true
+    },
+    {
+      "check": "unique_common_beat_id",
+      "passed": true
+    },
+    {
+      "check": "unique_common_record_rpeak",
+      "passed": true
+    },
+    {
+      "check": "no_nonbeat_in_beats",
+      "passed": true
+    },
+    {
+      "check": "201_202_same_patient",
+      "passed": true
+    },
+    {
+      "check": "independent_annotation_reread_alignment",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_unique_beats_across_splits",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_unique_record_rpeak",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_only_NSV",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_every_original_beat_accounted",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_every_exclusion_explained",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_all_context_segments_preserve_original_adjacency",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_crop_boundary_acceptance_rejection",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_train_CSV_roundtrip",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_validation_CSV_roundtrip",
+      "passed": true
+    },
+    {
+      "check": "A_intra_patient_test_CSV_roundtrip",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_unique_beats_across_splits",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_unique_record_rpeak",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_only_NSV",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_every_original_beat_accounted",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_every_exclusion_explained",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_all_context_segments_preserve_original_adjacency",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_crop_boundary_acceptance_rejection",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_train_CSV_roundtrip",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_validation_CSV_roundtrip",
+      "passed": true
+    },
+    {
+      "check": "B_inter_patient_test_CSV_roundtrip",
+      "passed": true
+    },
+    {
+      "check": "A_disjoint_signal_intervals_and_guard",
+      "passed": true
+    },
+    {
+      "check": "A_manifest_matches_signal_ownership",
+      "passed": true
+    },
+    {
+      "check": "B_disjoint_patients",
+      "passed": true
+    },
+    {
+      "check": "B_no_201_in_any_split",
+      "passed": true
+    },
+    {
+      "check": "B_test_exact_DS2",
+      "passed": true
+    },
+    {
+      "check": "B_train_validation_only_DS1_minus201",
+      "passed": true
+    },
+    {
+      "check": "B_validation_has_NSV",
+      "passed": true
+    },
+    {
+      "check": "B_selection_independent_of_DS2_labels",
+      "passed": true
+    }
+  ]
+}

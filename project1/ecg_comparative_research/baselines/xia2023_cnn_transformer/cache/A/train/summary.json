@@ -1,0 +1,24 @@
+{
+  "phase1_target_beats": 69896,
+  "valid_unique_beats": 65632,
+  "excluded_beats": 4264,
+  "coverage": 0.9389950784021975,
+  "sequence_windows": 19389,
+  "token_exposures": 281140,
+  "padding_slots": 9695,
+  "class_counts": {
+    "N": 59837,
+    "S": 1824,
+    "V": 3971
+  },
+  "exclusion_reasons": {
+    "no_previous_beat_in_same_source_segment": 2479,
+    "no_next_beat_in_same_source_segment": 1777,
+    "t_peak_near_search_end": 3,
+    "previous_t_peak_near_search_end": 3,
+    "t_amplitude_below_threshold": 1,
+    "previous_t_amplitude_below_threshold": 1
+  },
+  "evaluation_once_per_original_beat": false,
+  "status": "PASS"
+}

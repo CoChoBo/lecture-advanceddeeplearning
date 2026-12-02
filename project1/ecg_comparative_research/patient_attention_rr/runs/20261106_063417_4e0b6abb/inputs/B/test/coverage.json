@@ -1,0 +1,28 @@
+{
+  "original_targets": 49317,
+  "cached_beats": 46389,
+  "evaluation_beats": 39225,
+  "coverage": 0.7953646815499726,
+  "classes": {
+    "N": 37117,
+    "S": 527,
+    "V": 1581
+  },
+  "total_sessions": 957,
+  "initialized_sessions": 426,
+  "original_patients": 22,
+  "initialized_patients": 22,
+  "excluded_reasons": {
+    "no_consecutive_five_N": 3642,
+    "legacy_waveform_failure": 2928,
+    "oracle_initial_five_N": 2130,
+    "before_oracle_initialization": 1224,
+    "no_post_initialization_target": 168
+  },
+  "oracle_initialization": true,
+  "classification_time": "after current beat observation",
+  "strict_online_causality": false,
+  "no_temporal_window": true,
+  "reference_policy": "fixed first five consecutive normal waveforms per continuous session",
+  "RR_policy": "two relative ratios, Train-only quantile clipping"
+}

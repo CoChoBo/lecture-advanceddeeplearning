@@ -1,0 +1,91 @@
+{
+  "rule": "Validation Macro-F1, then Validation S F1, then Validation V F1, then experiment ID; no Test metrics used",
+  "selected": [
+    {
+      "id": "M3_SEQ15_RR2_DATASET_A_SEED42",
+      "model": "M3",
+      "sequence_length": 15,
+      "rr_dim": 2,
+      "dataset": "A",
+      "cls": false
+    },
+    {
+      "id": "M3_SEQ15_RR3_DATASET_A_SEED42",
+      "model": "M3",
+      "sequence_length": 15,
+      "rr_dim": 3,
+      "dataset": "A",
+      "cls": false
+    },
+    {
+      "id": "M1_SEQ15_RR2_DATASET_A_SEED42",
+      "model": "M1",
+      "sequence_length": 15,
+      "rr_dim": 2,
+      "dataset": "A",
+      "cls": false
+    },
+    {
+      "id": "M2_SEQ15_RR1_DATASET_B_SEED42",
+      "model": "M2",
+      "sequence_length": 15,
+      "rr_dim": 1,
+      "dataset": "B",
+      "cls": false
+    },
+    {
+      "id": "M2_SEQ10_RR3_DATASET_B_SEED42",
+      "model": "M2",
+      "sequence_length": 10,
+      "rr_dim": 3,
+      "dataset": "B",
+      "cls": false
+    },
+    {
+      "id": "M2_SEQ10_RR2_DATASET_B_SEED42",
+      "model": "M2",
+      "sequence_length": 10,
+      "rr_dim": 2,
+      "dataset": "B",
+      "cls": false
+    }
+  ],
+  "validation_artifact_hashes": {
+    "M1_SEQ10_RR1_DATASET_A_SEED42": "387199d4fc1899cb6c6ce34efb6c5d159b6cb28dc076e5e43cdeb5b5f72351b3",
+    "M1_SEQ10_RR1_DATASET_B_SEED42": "88db71f817f6beb138908a84d525b1ecef942894bfee6a653d817d14685ad9a9",
+    "M1_SEQ10_RR2_DATASET_A_SEED42": "1e42b5e003f2560bacc61b04fc02dcd8a558ed1fa24c1734cea4383bb894ba0e",
+    "M1_SEQ10_RR2_DATASET_B_SEED42": "331ca3af332b3ec3f43ca6ad975d701e963eca75dcae1ac0f80b4a6d7c07df4b",
+    "M1_SEQ10_RR3_DATASET_A_SEED42": "5cc54444518a1212e8b808d55c2eaa339710412d35670e98b46232dea5d59b1b",
+    "M1_SEQ10_RR3_DATASET_B_SEED42": "87d8e0be0ed5639f151478c0ac0b2f4ddaa8f95e7fef6adaf8d90930838f039c",
+    "M1_SEQ15_RR1_DATASET_A_SEED42": "4a810b483495ccf8c9455722bf50f8f1e6d567f79ae4253b947dca691651e555",
+    "M1_SEQ15_RR1_DATASET_B_SEED42": "1e660a696c369860c49feb8e27fd0c2ac628832e73aef13facb5d02899fac358",
+    "M1_SEQ15_RR2_DATASET_A_SEED42": "46754d3ac8703cb87494cc1d0fa1c40cf40d09b29a9dc8c7cf0f2a4627729fd7",
+    "M1_SEQ15_RR2_DATASET_B_SEED42": "0531e737b875537026cde3d3fafc44a776bd7546625734c35d3bc8c6d513cb2b",
+    "M1_SEQ15_RR3_DATASET_A_SEED42": "20056f7951adeba8712d278541e7587e3c1a596f325f49532724f00aef59096e",
+    "M1_SEQ15_RR3_DATASET_B_SEED42": "a179ead13fa61d16ea527e3eff86645ccbd9a17ff207c4412851564ea7becf59",
+    "M2_SEQ10_RR1_DATASET_A_SEED42": "a4a8b54973bf88e88ae061682ffe5e711fce3bb0257bab3767de9ad57543f52f",
+    "M2_SEQ10_RR1_DATASET_B_SEED42": "e4bc0707db0dd8d0aa681c1ac36ac2cda851eb36f985aa2862c33f7943d5c67a",
+    "M2_SEQ10_RR2_DATASET_A_SEED42": "fc9313023601c685da7d6f4fd8ae08418f7acd619b8cf8308eb8a2d65ea7eaac",
+    "M2_SEQ10_RR2_DATASET_B_SEED42": "cfe3dc2cae5397bab4a4905a8654da2e14901d1de483f2cf4b1d7a7779cee74d",
+    "M2_SEQ10_RR3_DATASET_A_SEED42": "1760b59cd481d122b8cf1b23d56d82b587b28d3c11362243c0872975299bca1e",
+    "M2_SEQ10_RR3_DATASET_B_SEED42": "27b2dd5af717cfc4a87ecc61d761a0e10618f4c20087d4b33b03c462b6e7c731",
+    "M2_SEQ15_RR1_DATASET_A_SEED42": "4f68c532dfcc2ffd8b08aa249c4226f186682a7faf2c8968b08f5a64d2b42b98",
+    "M2_SEQ15_RR1_DATASET_B_SEED42": "8ed450f4a5e48b8910758dc9b01377509f8cf37be922422eddfdee97b3e031a1",
+    "M2_SEQ15_RR2_DATASET_A_SEED42": "ed20742d86a412fd5e4ec987e5e9bbf66df57397e52fef2acbc5f91f10dda734",
+    "M2_SEQ15_RR2_DATASET_B_SEED42": "c42a2a2fa8a431ebb6adef9286f3ca7718a2187ec5366f9fe6db5f6f912391ad",
+    "M2_SEQ15_RR3_DATASET_A_SEED42": "ef1ae184c6294dde541b5e016be6b20d32939e105f680a5df90fc259f6d864f3",
+    "M2_SEQ15_RR3_DATASET_B_SEED42": "ef24bcee1e80fd073d8a63fd7b256a61aec7c1bc7f8f10481bb064eb0ed06e9a",
+    "M3_SEQ10_RR1_DATASET_A_SEED42": "b890cff283cd4511caece384dcfa5c98d66ac1ee1013086ff6b888032cc5b8b2",
+    "M3_SEQ10_RR1_DATASET_B_SEED42": "1fc9ae29feb6ea99b3649b110b2f527e1f05ca2f46e31bee835a4470be97f492",
+    "M3_SEQ10_RR2_DATASET_A_SEED42": "889388a8b8fd10894545f016b2298b2ea22cc9674366d08e9e02d952e5643ffe",
+    "M3_SEQ10_RR2_DATASET_B_SEED42": "e7ae59fe21c1184f22dff5b7135269d6ee5efbe63dc25a0119e721eb508f4051",
+    "M3_SEQ10_RR3_DATASET_A_SEED42": "f19449318c28afa432b9d477a8fafb3a722e13e76fd38002eb30b3bd168174d6",
+    "M3_SEQ10_RR3_DATASET_B_SEED42": "420711ea4393022a791f6104d212a98b8589faaeec08c17a972fd09208815218",
+    "M3_SEQ15_RR1_DATASET_A_SEED42": "e2b66b392db4de2540fbbe4edf772f37aca142c935478dde9394517bf4c15083",
+    "M3_SEQ15_RR1_DATASET_B_SEED42": "05862899004a29da9c7b92a0916f7115039a8691162b47a56f24728f036a888c",
+    "M3_SEQ15_RR2_DATASET_A_SEED42": "4a9e5c7cecf33b3c39edad2963686ed614d492f0c602b9680806c943baa8c542",
+    "M3_SEQ15_RR2_DATASET_B_SEED42": "449515e91e69bb3e83dfb1e5c4124d67c49de50982dd87c051f968bef8c2b2a3",
+    "M3_SEQ15_RR3_DATASET_A_SEED42": "6182602964797d11223b907de7e4e97953f9f9df308e71992d9e7aaaddb091de",
+    "M3_SEQ15_RR3_DATASET_B_SEED42": "8bd86c444c1746ccbf0e5c4131c5ca7ca7445d832c233d43473f2ea0548fea36"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "identity": "314c90999d617d01500cc67504278d75790bb648e66f16f37a06745772ae05d2",
+  "project": "/home/jovyan/lecture-advanceddeeplearning/project1",
+  "phase1": "/home/jovyan/lecture-advanceddeeplearning/project1/results/ecg_datasets_v1_seed20261105",
+  "raw": "/home/jovyan/lecture-advanceddeeplearning/project1/data/mitdb",
+  "config": {
+    "seed": 42,
+    "input_policy": "offline_legacy_tend",
+    "normal_init_beats": 5,
+    "window_size": 15,
+    "stride": 1,
+    "sample_length": 280,
+    "embedding_dim": 128,
+    "cnn_channels": [
+      32,
+      64,
+      128
+    ],
+    "cnn_kernel": 5,
+    "cnn_pool_after": [
+      0,
+      1
+    ],
+    "transformer_layers": 2,
+    "attention_heads": 8,
+    "ffn_dim": 256,
+    "dropout": 0.1,
+    "label_embedding_dim": 16,
+    "gru_hidden_size": 128,
+    "gru_num_layers": 1,
+    "prototype_detach": false,
+    "state_reset_each_beat_control": false,
+    "tbptt_steps": 32,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "loss": "cross_entropy",
+    "class_weights": "inverse_frequency",
+    "max_epochs": 100,
+    "early_stopping_patience": 15,
+    "gradient_clip_norm": 1.0,
+    "device": "auto",
+    "cpu_threads": 2,
+    "allow_busy_gpu": false,
+    "minimum_free_gpu_MiB": 1024,
+    "amp": false,
+    "execution": {
+      "auto_run": true,
+      "prepare": true,
+      "smoke": true,
+      "train": true,
+      "evaluate": true,
+      "report": true,
+      "training_authorized": true
+    },
+    "design_basis_sha256": "92a987a9b2047ac533b4242f7c89510c373702c39a9674d43c5ba6a3115d535a"
+  },
+  "sources": {
+    "__init__.py": "2483dfebb85528b765d61e8359f53dcd7d7810256bb6b700d67e636729e3a3dd",
+    "core.py": "3e87adc36dd0b8daa9675823698c49c6c01d1f6b7b5beffbfdbd0c77aabfd2d9",
+    "data.py": "61f97f61c76e4aa29fa22835923c715b4756c474d8f46836bb4b0a7bc4a59fcf",
+    "engine.py": "b30984fe6f1de3067aed044cd7dd4ad96b7e467341c4a1514ca179f497b48313",
+    "legacy/__init__.py": "e801ff97d9d45c88d96a9baeb29fa65e700a04048861c7ab214dbd8a0d1e5ab3",
+    "legacy/preprocessing.py": "3eb7319aac2e5ebf78e9e56d12a9d758a4b6c4e4ee970c971de7d75f7f97a71e",
+    "legacy/utils.py": "42ae08431c028dba2fc83cfeb342726c30a534554492abfc22fde233908b68ff",
+    "model.py": "4d4bb95ac9aacbe6b1d03f952d51657e1acee61b1c5a59ec5238cf9b50ea2892",
+    "report.py": "0b6d182e61599fb59db3813629c73fc2c7407ae3da94bdd59ad7818f95009487",
+    "statistics.py": "bf1e5e6e3c9a7288bc88fee2a2610a8de1859e9003e69c2b2edf98f088af6351",
+    "testing.py": "241ebface8824a61d75a2bf96aeead595c214cd89ae7ed7bd9c8829f92857590",
+    "tests.py": "84f7557a6e7a53856ea8433a2394929599a12d2e8642d8a75bbd857d0a0d6059",
+    "workflow.py": "07406ba3e0294175b4ff2d38ce073b0812ea6850d4dc48629e8eb7e4779187bc"
+  },
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "wfdb": "4.3.1",
+    "matplotlib": "3.11.1"
+  },
+  "synthetic": false,
+  "baseline": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/baselines/xia2023_cnn_transformer"
+}

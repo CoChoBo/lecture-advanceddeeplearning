@@ -1,0 +1,13 @@
+{
+  "source_notebook": "cnn_transformer_nsv_sixvector_relative_rr_runall_fixed.ipynb",
+  "source_sha256": "ca5d763f7c2211125f866ea49b6bed2618029952a7d8a2d25460970c80701145",
+  "cell_sha256": {
+    "RR_SOURCE": "b996f2dfe5eeb274aef4225c5f3ec23a170aecef2e5613682191b2465ff42618",
+    "MODEL_SOURCE": "01696b3da4ea6e73c178936426ef3ec76a7c65a3c31736d8182d69b077e8f801",
+    "DATA_SOURCE": "ef433e3242df3b5faada22a0ae500748595d0ea46c21920b8cbe87c061c83a0f",
+    "WINDOW_SOURCE": "8d4421c623ee5ceb70b5f9fad2f25c78e0b4fe4e77988314d46db1f2bac8d8fd",
+    "DATASET_SOURCE": "d950182b82f2cc934116993b320bbe166e98d3df3936529f7608ddc4b90b2a09",
+    "SEED_SOURCE": "835fbb7b45da0ee5f4b7123aea75f26b2ac46a29729d41fc7bf2e478748fa339"
+  },
+  "scope": "Original RR/model/loader/window/Dataset/seed source copied verbatim; no training code."
+}

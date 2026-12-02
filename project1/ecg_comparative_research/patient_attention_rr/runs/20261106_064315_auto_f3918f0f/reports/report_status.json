@@ -1,0 +1,17 @@
+{
+  "completed_test_models": 3,
+  "planned": 3,
+  "imports": [
+    {
+      "model": "Xia Baseline",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/baselines/xia2023_cnn_transformer/experiments/inter_patient/evaluation",
+      "status": "IMPORTED"
+    },
+    {
+      "model": "Grid Val-best",
+      "experiment_id": "M2_SEQ15_RR1_DATASET_B_SEED42",
+      "path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/transformer_grid_search/runs/d4f68ff394441342/experiments/M2_SEQ15_RR1_DATASET_B_SEED42/test",
+      "status": "IMPORTED"
+    }
+  ]
+}

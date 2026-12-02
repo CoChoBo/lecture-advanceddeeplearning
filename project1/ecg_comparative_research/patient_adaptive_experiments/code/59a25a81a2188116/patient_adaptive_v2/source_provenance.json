@@ -1,0 +1,30 @@
+[
+  {
+    "target": "legacy/preprocessing.py",
+    "source": "xia2023_baseline/preprocessing.py",
+    "source_sha256": "7ee3969880fededa4487a02ba608c11d7aa38cd7ccf8e77dbf39edfef98afe20",
+    "snapshot_sha256": "7ee3969880fededa4487a02ba608c11d7aa38cd7ccf8e77dbf39edfef98afe20",
+    "modifications": "none"
+  },
+  {
+    "target": "legacy/utils.py",
+    "source": "xia2023_baseline/utils.py",
+    "source_sha256": "d28271995c09152db4fb74cde7cbe80ba21ec5c40603fdafa42681b7dbe4eed8",
+    "snapshot_sha256": "d28271995c09152db4fb74cde7cbe80ba21ec5c40603fdafa42681b7dbe4eed8",
+    "modifications": "none"
+  },
+  {
+    "target": "statistics.py",
+    "source": "ecg_grid/statistics.py",
+    "source_sha256": "9ffd3927d9117ad534f6391940bcfd0776bb68e7f84b19a6f985dc2a1bc33442",
+    "snapshot_sha256": "dbfb9342e3314bdca042a8a3e4036b71a78eec9f636ffa29fd056e391732b586",
+    "modifications": "local import path/logging/project wording only; metric formulas preserved"
+  },
+  {
+    "target": "core.py",
+    "source": "ecg_grid/core.py",
+    "source_sha256": "e1130a2a39e957d469c02c50abf174152d5be87e3748ef0fdba92dfd49078e4a",
+    "snapshot_sha256": "3e87adc36dd0b8daa9675823698c49c6c01d1f6b7b5beffbfdbd0c77aabfd2d9",
+    "modifications": "local import path/logging/project wording only; metric formulas preserved"
+  }
+]

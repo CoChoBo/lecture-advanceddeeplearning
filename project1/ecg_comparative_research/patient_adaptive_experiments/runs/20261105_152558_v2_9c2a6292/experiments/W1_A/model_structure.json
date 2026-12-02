@@ -1,0 +1,23 @@
+{
+  "model": "W1",
+  "normal": false,
+  "feedback": false,
+  "gru": false,
+  "fusion": "none",
+  "conv_layers": 3,
+  "cnn_channels": [
+    32,
+    64,
+    128
+  ],
+  "cnn_kernel": 5,
+  "cnn_pool_after": [
+    0,
+    1
+  ],
+  "transformer_layers": 2,
+  "embedding_dim": 128,
+  "parameter_count": 350467,
+  "prototype_detach": false,
+  "token_count": 15
+}

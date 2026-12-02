@@ -1,0 +1,49 @@
+{
+  "wave_mean": -0.352678577492265,
+  "wave_std": 0.4997891550805121,
+  "rr_mean": [
+    0.7665299773216248,
+    0.7665320634841919,
+    1.0158376693725586,
+    1.019527792930603
+  ],
+  "rr_std": [
+    0.549148440361023,
+    0.5491434335708618,
+    0.458284854888916,
+    0.5167089104652405
+  ],
+  "fit_records": [
+    "101",
+    "106",
+    "108",
+    "109",
+    "112",
+    "114",
+    "118",
+    "119",
+    "122",
+    "124",
+    "203",
+    "205",
+    "207",
+    "208",
+    "209",
+    "215",
+    "230"
+  ],
+  "rr_feature_names": [
+    "RR_prev",
+    "RR_next",
+    "RR_prev_relative",
+    "RR_next_relative"
+  ],
+  "relative_observed_std": [
+    0.458284854888916,
+    0.5167089104652405
+  ],
+  "relative_fit_rows": 40006,
+  "constant_relative_features": [],
+  "absolute_rr_statistics": "reused original training statistics after verification",
+  "relative_rr_statistics": "fit using raw relative ratios of training-record rows only"
+}

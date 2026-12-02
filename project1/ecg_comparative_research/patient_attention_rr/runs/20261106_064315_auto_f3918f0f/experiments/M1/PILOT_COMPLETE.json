@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "signature": "fc9759885d7aa11e1a3548a760dd98d38e2a1a7e297d680702507241ac965d5d",
+  "epochs": 5,
+  "best_epoch": 5,
+  "best_validation_macro_f1": 0.41062632595652593,
+  "parameter_count": 117891,
+  "training_seconds": 14.889605508185923,
+  "phase": "pilot",
+  "common_initial_weights_sha256": "fe20853690fbe3ee21ab764360f34983ee2e2598eaec25dd211a4ca482f03b92",
+  "diagnostics": {
+    "status": "PASS",
+    "severe": [],
+    "warnings": [],
+    "interpretation": "Diagnostic only; a five-epoch pilot does not establish model superiority"
+  }
+}

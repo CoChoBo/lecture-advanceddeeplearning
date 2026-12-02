@@ -1,0 +1,180 @@
+{
+  "A": {
+    "train": {
+      "original_targets": 69896,
+      "waveform_valid": 65632,
+      "evaluation_beats": 50509,
+      "coverage": 0.7226307657090535,
+      "classes": {
+        "N": 48659,
+        "S": 357,
+        "V": 1493
+      },
+      "total_sessions": 1430,
+      "initialized_sessions": 396,
+      "patients": 43,
+      "initialized_patients": 42,
+      "excluded_reasons": {
+        "no_consecutive_normal_initialization": 6468,
+        "legacy_waveform_failure": 4264,
+        "window_warmup": 3564,
+        "no_post_initialization_full_window": 2472,
+        "oracle_initialization": 1980,
+        "before_oracle_initialization": 639
+      },
+      "session_boundaries": "record/patient/split/FQ/nonbeat/original-order gap/waveform failure",
+      "fq_removed_target_count": null,
+      "fq_note": "F/Q are outside original N/S/V denominator; adjacent targets are never joined.",
+      "oracle_initialization": true,
+      "input_policy": "offline_legacy_tend",
+      "strict_causal": false
+    },
+    "validation": {
+      "original_targets": 14942,
+      "waveform_valid": 14043,
+      "evaluation_beats": 10459,
+      "coverage": 0.6999732298219783,
+      "classes": {
+        "N": 10026,
+        "S": 143,
+        "V": 290
+      },
+      "total_sessions": 340,
+      "initialized_sessions": 96,
+      "patients": 43,
+      "initialized_patients": 43,
+      "excluded_reasons": {
+        "no_consecutive_normal_initialization": 1494,
+        "legacy_waveform_failure": 899,
+        "window_warmup": 864,
+        "no_post_initialization_full_window": 524,
+        "oracle_initialization": 480,
+        "before_oracle_initialization": 222
+      },
+      "session_boundaries": "record/patient/split/FQ/nonbeat/original-order gap/waveform failure",
+      "fq_removed_target_count": null,
+      "fq_note": "F/Q are outside original N/S/V denominator; adjacent targets are never joined.",
+      "oracle_initialization": true,
+      "input_policy": "offline_legacy_tend",
+      "strict_causal": false
+    },
+    "test": {
+      "original_targets": 14988,
+      "waveform_valid": 14390,
+      "evaluation_beats": 10659,
+      "coverage": 0.7111689351481185,
+      "classes": {
+        "N": 10223,
+        "S": 138,
+        "V": 298
+      },
+      "total_sessions": 273,
+      "initialized_sessions": 113,
+      "patients": 43,
+      "initialized_patients": 42,
+      "excluded_reasons": {
+        "no_consecutive_normal_initialization": 1416,
+        "window_warmup": 1017,
+        "legacy_waveform_failure": 598,
+        "oracle_initialization": 565,
+        "no_post_initialization_full_window": 395,
+        "before_oracle_initialization": 338
+      },
+      "session_boundaries": "record/patient/split/FQ/nonbeat/original-order gap/waveform failure",
+      "fq_removed_target_count": null,
+      "fq_note": "F/Q are outside original N/S/V denominator; adjacent targets are never joined.",
+      "oracle_initialization": true,
+      "input_policy": "offline_legacy_tend",
+      "strict_causal": false
+    }
+  },
+  "B": {
+    "train": {
+      "original_targets": 40498,
+      "waveform_valid": 38128,
+      "evaluation_beats": 29009,
+      "coverage": 0.7163069781223764,
+      "classes": {
+        "N": 28071,
+        "S": 176,
+        "V": 762
+      },
+      "total_sessions": 881,
+      "initialized_sessions": 242,
+      "patients": 17,
+      "initialized_patients": 17,
+      "excluded_reasons": {
+        "no_consecutive_normal_initialization": 4098,
+        "legacy_waveform_failure": 2370,
+        "window_warmup": 2178,
+        "no_post_initialization_full_window": 1325,
+        "oracle_initialization": 1210,
+        "before_oracle_initialization": 308
+      },
+      "session_boundaries": "record/patient/split/FQ/nonbeat/original-order gap/waveform failure",
+      "fq_removed_target_count": null,
+      "fq_note": "F/Q are outside original N/S/V denominator; adjacent targets are never joined.",
+      "oracle_initialization": true,
+      "input_policy": "offline_legacy_tend",
+      "strict_causal": false
+    },
+    "validation": {
+      "original_targets": 8139,
+      "waveform_valid": 7972,
+      "evaluation_beats": 6979,
+      "coverage": 0.857476348445755,
+      "classes": {
+        "N": 6815,
+        "S": 145,
+        "V": 19
+      },
+      "total_sessions": 74,
+      "initialized_sessions": 33,
+      "patients": 4,
+      "initialized_patients": 4,
+      "excluded_reasons": {
+        "no_consecutive_normal_initialization": 405,
+        "window_warmup": 297,
+        "legacy_waveform_failure": 167,
+        "oracle_initialization": 165,
+        "no_post_initialization_full_window": 106,
+        "before_oracle_initialization": 20
+      },
+      "session_boundaries": "record/patient/split/FQ/nonbeat/original-order gap/waveform failure",
+      "fq_removed_target_count": null,
+      "fq_note": "F/Q are outside original N/S/V denominator; adjacent targets are never joined.",
+      "oracle_initialization": true,
+      "input_policy": "offline_legacy_tend",
+      "strict_causal": false
+    },
+    "test": {
+      "original_targets": 49317,
+      "waveform_valid": 46389,
+      "evaluation_beats": 36169,
+      "coverage": 0.7333982196808403,
+      "classes": {
+        "N": 34346,
+        "S": 458,
+        "V": 1365
+      },
+      "total_sessions": 957,
+      "initialized_sessions": 261,
+      "patients": 22,
+      "initialized_patients": 22,
+      "excluded_reasons": {
+        "no_consecutive_normal_initialization": 3642,
+        "legacy_waveform_failure": 2928,
+        "window_warmup": 2349,
+        "no_post_initialization_full_window": 1926,
+        "oracle_initialization": 1305,
+        "before_oracle_initialization": 998
+      },
+      "session_boundaries": "record/patient/split/FQ/nonbeat/original-order gap/waveform failure",
+      "fq_removed_target_count": null,
+      "fq_note": "F/Q are outside original N/S/V denominator; adjacent targets are never joined.",
+      "oracle_initialization": true,
+      "input_policy": "offline_legacy_tend",
+      "strict_causal": false
+    }
+  }
+}

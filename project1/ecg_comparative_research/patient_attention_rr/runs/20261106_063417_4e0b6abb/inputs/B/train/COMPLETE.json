@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "identity": "7c88eda206039a10a02e78c8124257d2e92aadcf1b680af89bb8427cf4e7123e",
+  "hashes": {
+    "source_reference.json": "5976d077fbfa0a8eacdb3d5ef9abd906a02dc54f725318d5d185b248bcad1145",
+    "normal_indices.npy": "4aa326fb22adb42e9cd87ee7e5ac78fd1639d13d792a08335310cf5ae6a29ec9",
+    "excluded_beats.csv": "ad11f37219e96c97991f6384cdd12c5e784781c408534a3fe1d301dc5797a38b",
+    "evaluation_ids.csv": "64b307da5d4734daa30275b72d320b8cb2a751a2c8e3b9177e309cc569dc4457",
+    "patient_coverage.csv": "15d4bfef177f0bdfc350399ec91e83b5f7c49b37ed1b9135993473e0bebd6c8b",
+    "coverage.json": "d7d86ed4cae0bdf147578e70295efaafaae5d2dbbf913c57ceae1f1ceee29678",
+    "rr_clipping_counts.csv": "2fc2b2adad9627a539c0ee410dc1ef574c49a8eac72e4e26127b1d1ad52a0179",
+    "sessions.json": "b9b73d47ce3a0c82be75ccf81683f9fb48022b5089e2bbc78b2170a70aa02ca2",
+    "beats.csv": "6af1028c5884082ad43e0d974d6fc665d644dea6083d7db18ae1dc377b326a3a"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "model_input": "252-sample normalized waveform for each of five real consecutive beats; four z-scored RR features per beat",
+  "raw_feature_columns": "RR_prev/RR_next in seconds; relative values are ratios before z-score",
+  "actual_model_columns": "model_input_*_zscore and model_rr_context_zscore_json",
+  "local_RR_reference": "Original label-free median, used to generate relative ratios, not an additional direct model input",
+  "analysis_only": "All preprocessing_diagnostics.csv columns/tags/PSD/crop activity features; never fed to model",
+  "annotation_context": "Ground truth displayed for review only, never used for median selection or model inference",
+  "P_wave_detection": "Not performed. possible_P_wave_truncation is an exploratory outside-crop activity flag.",
+  "physical_comparison": "Raw crop versus model waveform after inverse saved global z-score; normalized amplitudes alone are not compared as distortion.",
+  "PSD": "Descriptive FFT band powers of 252-sample segments; coarse resolution, not evidence of a filter."
+}

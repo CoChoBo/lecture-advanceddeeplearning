@@ -1,0 +1,13 @@
+{
+  "status": "RUNNING",
+  "stage": "train",
+  "execution": {
+    "auto_run": true,
+    "prepare": true,
+    "smoke": true,
+    "train": true,
+    "evaluate": true,
+    "report": true,
+    "training_authorized": true
+  }
+}

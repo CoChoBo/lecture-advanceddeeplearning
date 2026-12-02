@@ -1,0 +1,155 @@
+{
+  "spec": {
+    "id": "M2_SEQ10_RR2_DATASET_A_SEED42",
+    "model": "M2",
+    "sequence_length": 10,
+    "rr_dim": 2,
+    "dataset": "A",
+    "cls": false
+  },
+  "config": {
+    "seed": 42,
+    "models": [
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "sequence_lengths": [
+      10,
+      15
+    ],
+    "rr_dimensions": [
+      1,
+      2,
+      3
+    ],
+    "datasets": [
+      "A",
+      "B"
+    ],
+    "embedding_dim": 128,
+    "attention_heads": 8,
+    "ffn_dim": 256,
+    "dropout": 0.1,
+    "epochs": 10,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "rmsprop_alpha": 0.9,
+    "rmsprop_epsilon": 1e-07,
+    "focal_alpha": 0.25,
+    "focal_gamma": 2.0,
+    "training_stride": 3,
+    "device": "auto",
+    "amp": false,
+    "cpu_threads": 2,
+    "micro_batch_size": 16,
+    "oom_recovery": true,
+    "minimum_free_gpu_MiB": 1024,
+    "allow_busy_gpu": false,
+    "top_k_per_dataset": 3,
+    "preprocessing": {
+      "version": "tangent_tend_v1",
+      "beat_length": 280,
+      "rr_unit": "seconds",
+      "amplitude_normalization": "none_raw_mV",
+      "interpolation": "linear_endpoint_inclusive",
+      "detection_smoothing_seconds": 0.012,
+      "t_search_start_seconds": 0.12,
+      "t_search_max_seconds": 0.6,
+      "t_search_rr_fraction": 0.75,
+      "t_min_amplitude_mV": 0.01
+    },
+    "cls_epochs": 100,
+    "early_stopping_patience": 10,
+    "early_stopping": false,
+    "cls_early_stopping": true
+  },
+  "workflow": {
+    "config": {
+      "seed": 42,
+      "models": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "sequence_lengths": [
+        10,
+        15
+      ],
+      "rr_dimensions": [
+        1,
+        2,
+        3
+      ],
+      "datasets": [
+        "A",
+        "B"
+      ],
+      "embedding_dim": 128,
+      "attention_heads": 8,
+      "ffn_dim": 256,
+      "dropout": 0.1,
+      "epochs": 10,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "rmsprop_alpha": 0.9,
+      "rmsprop_epsilon": 1e-07,
+      "focal_alpha": 0.25,
+      "focal_gamma": 2.0,
+      "training_stride": 3,
+      "device": "auto",
+      "amp": false,
+      "cpu_threads": 2,
+      "micro_batch_size": 16,
+      "oom_recovery": true,
+      "minimum_free_gpu_MiB": 1024,
+      "allow_busy_gpu": false,
+      "top_k_per_dataset": 3,
+      "preprocessing": {
+        "version": "tangent_tend_v1",
+        "beat_length": 280,
+        "rr_unit": "seconds",
+        "amplitude_normalization": "none_raw_mV",
+        "interpolation": "linear_endpoint_inclusive",
+        "detection_smoothing_seconds": 0.012,
+        "t_search_start_seconds": 0.12,
+        "t_search_max_seconds": 0.6,
+        "t_search_rr_fraction": 0.75,
+        "t_min_amplitude_mV": 0.01
+      },
+      "cls_epochs": 100,
+      "early_stopping_patience": 10,
+      "early_stopping": false,
+      "cls_early_stopping": true
+    },
+    "source_hashes": {
+      "__init__.py": "49dc6fd020a89e240a2929b9b1f102a05bb14cd018d6d32177cd6ddd8f7e6a98",
+      "core.py": "e1130a2a39e957d469c02c50abf174152d5be87e3748ef0fdba92dfd49078e4a",
+      "data.py": "e5dfb721e6af14126014640c44968a19959e7658e92680f36615a3a6208a9335",
+      "engine.py": "d077acb69cc11e61299603a4fb24f1b1044e6db86a66f405a3e230216917760b",
+      "models.py": "7604e05663e2e8d0ac2fc53b81e995a03b134a02b6cefea198f86d929b682f68",
+      "report.py": "a99c7b8f6cd4e9e1679564882c7f5b92b3e9151c53c3b95b1e7fd49319603613",
+      "statistics.py": "3e1ba5d8429aa1521e3ffefd05bf1a02790b6d653f9afb5f534a4a759b1319b8",
+      "workflow.py": "5d54f6a3b3ac1e60dea68578f2545e0c1c815fcc14b66359c12f78d070f00e1f",
+      "xia_compat/__init__.py": "49dc6fd020a89e240a2929b9b1f102a05bb14cd018d6d32177cd6ddd8f7e6a98",
+      "xia_compat/model.py": "9960a08e26fd9cb204aa6a56da157c2d96037ffbe16c61f261d77f5f357ae86a",
+      "xia_compat/preprocessing.py": "3eb7319aac2e5ebf78e9e56d12a9d758a4b6c4e4ee970c971de7d75f7f97a71e",
+      "xia_compat/utils.py": "42ae08431c028dba2fc83cfeb342726c30a534554492abfc22fde233908b68ff"
+    },
+    "phase1_signature": "1627919ccdf2d7672cc2272d17f4590d652d6ca3917a0f4ce64741546d60ce6b",
+    "package_versions": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.5.2",
+      "pandas": "3.0.5",
+      "scipy": "1.18.0",
+      "wfdb": "4.3.1",
+      "matplotlib": "3.11.1"
+    },
+    "run_label": "default"
+  },
+  "inputs": {
+    "train": "dd16826d3a2fa032d616517a1412061820c0de0d37c72edade5cde8d66d651d1",
+    "validation": "8616f478799d5486e3e7a9d4e6f6a06f63a2096eae8884d1d24d170385f07205",
+    "test": "40c9dd407cc8b5e5dc61a0b36e908c8c04aa5249cb22e640163cd3954be1ac08"
+  }
+}

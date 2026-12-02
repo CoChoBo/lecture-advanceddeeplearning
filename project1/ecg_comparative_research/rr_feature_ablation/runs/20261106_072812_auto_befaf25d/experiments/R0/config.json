@@ -1,0 +1,60 @@
+{
+  "model": "R0",
+  "config": {
+    "seed": 42,
+    "dataset": "B",
+    "input_policy": "offline_legacy_tend",
+    "sample_length": 280,
+    "normal_init_beats": 5,
+    "embedding_dim": 128,
+    "cnn_channels": [
+      32,
+      64,
+      128
+    ],
+    "cnn_kernel": 5,
+    "cnn_pool_after": [
+      0,
+      1
+    ],
+    "mlp_hidden": 128,
+    "batch_size": 128,
+    "evaluation_batch_size": 256,
+    "normal_cache_batch_size": 32,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "loss": "cross_entropy",
+    "class_weights": "inverse_frequency",
+    "gradient_clip_norm": 1.0,
+    "pilot_epochs": 3,
+    "max_epochs": 30,
+    "early_stopping_patience": 7,
+    "device": "auto",
+    "cpu_threads": 2,
+    "allow_busy_gpu": false,
+    "minimum_free_gpu_MiB": 1024,
+    "amp": false,
+    "rr_epsilon": 1e-06,
+    "rr_normal_statistic": "median_between_initial_five",
+    "rr_clip_lower_quantile": 0.001,
+    "rr_clip_upper_quantile": 0.999,
+    "execution": {
+      "auto_run": true,
+      "prepare": true,
+      "smoke": true,
+      "pilot": true,
+      "train": true,
+      "evaluate": true,
+      "report": true,
+      "training_authorized": true
+    },
+    "experiment": "RR_feature_ablation_v1"
+  },
+  "run": "82c2a6b77049b6b61f6b732e2f3227d9075c9e2a262bbcf4d0d2ec3cf00cfc39",
+  "inputs": {
+    "train": "490607cfcdd89b6996be691a187db20f48c7f4ef257b74b415c91dc6aba6f7f1",
+    "validation": "3e8fa8aa2767fa6345b3c51f56de347daa45e98afd0d5bbf07927d7173b095fe",
+    "test": "27efe373dd40faf6af92010be55b297dbce84166aef57003686ed24db9ba8312"
+  }
+}

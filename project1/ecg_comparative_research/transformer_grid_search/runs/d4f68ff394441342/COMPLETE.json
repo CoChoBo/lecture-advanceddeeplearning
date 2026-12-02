@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "phase": "COMPLETED",
+  "completed_grid_training": 36,
+  "total_grid": 36,
+  "completed_cls_training": 6,
+  "total_cls": 6,
+  "completed_test_evaluation": 42,
+  "total_test": 42
+}

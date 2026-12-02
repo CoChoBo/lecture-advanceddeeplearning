@@ -1,0 +1,9 @@
+{
+  "cache": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/baselines/xia2023_cnn_transformer/cache/A/validation",
+  "cache_complete_sha256": "e717481134ed8bb0f933870d79cefa022c68ebcba925883c6884aa6cba1d8119",
+  "waves_path": "/home/jovyan/lecture-advanceddeeplearning/project1/ecg_comparative_research/baselines/xia2023_cnn_transformer/cache/A/validation/waves.npy",
+  "waves_sha256": "e57bbea7f43f8af3f4a4de8cec437759b8f4a1d3daf437e2bb2e0860975616d2",
+  "input_policy": "offline_legacy_tend",
+  "strict_causal": false,
+  "warning": "Next-Rpeak T-end search and bidirectional smoothing use lookahead"
+}

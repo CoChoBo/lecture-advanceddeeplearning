@@ -1,0 +1,533 @@
+{
+  "status": "PASS",
+  "device": "cpu",
+  "maximum_predictions_per_case": 8,
+  "cases": [
+    {
+      "model": "W1",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        null
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 350467,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W2",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        null
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 400003,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W3",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        null
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 352579,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W4",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        null
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 402115,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W5",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.02924692426863134
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 565123,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W6",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.029098256725898868
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 567235,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W5-T",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.0009881650603450428
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 565251,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W6-T",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.0010367806502957053
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 567363,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W5-D",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.0007822883988714081
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 581763,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W6-D",
+      "dataset": "A",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.0010794350878315581
+      ],
+      "train_beat_ids": [
+        "mitdb:100:atr:000016",
+        "mitdb:100:atr:000017",
+        "mitdb:100:atr:000018",
+        "mitdb:100:atr:000019",
+        "mitdb:100:atr:000020",
+        "mitdb:100:atr:000021",
+        "mitdb:100:atr:000022",
+        "mitdb:100:atr:000023"
+      ],
+      "parameter_count": 583875,
+      "train_only_class_weights": [
+        0.3460065722465515,
+        47.16059875488281,
+        11.276847839355469
+      ]
+    },
+    {
+      "model": "W1",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        null
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 350467,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W2",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        null
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 400003,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W3",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        null
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 352579,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W4",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        null
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 402115,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W5",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.02930445181949411
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 565123,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W6",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.029136501141027824
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 567235,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W5-T",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.0009764660997175251
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 565251,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W6-T",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.0010321635141254965
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 567363,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W5-D",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.0007797277968020499
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 581763,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    },
+    {
+      "model": "W6-D",
+      "dataset": "B",
+      "status": "PASS",
+      "predictions": 8,
+      "finite": true,
+      "gru_gradient_norm": [
+        0.0010622229651887226
+      ],
+      "train_beat_ids": [
+        "mitdb:101:atr:000016",
+        "mitdb:101:atr:000017",
+        "mitdb:101:atr:000018",
+        "mitdb:101:atr:000019",
+        "mitdb:101:atr:000020",
+        "mitdb:101:atr:000021",
+        "mitdb:101:atr:000022",
+        "mitdb:101:atr:000023"
+      ],
+      "parameter_count": 583875,
+      "train_only_class_weights": [
+        0.3444717526435852,
+        54.941287994384766,
+        12.689850807189941
+      ]
+    }
+  ],
+  "long_training_started": false,
+  "config_digest": "72927611ccd008d7f29126b1ea0874a1e1751829f79edbdda02d83fa29af9397",
+  "train_input_hashes": {
+    "A": "78e5976a79e9511857d33a0be56912b5b3be2721f55fe329e9a031d3b667f5a5",
+    "B": "fcf394d5bcdac10d6ff09777b6f1bf699c4acb59773c4c225f5a32ef503a165d"
+  }
+}

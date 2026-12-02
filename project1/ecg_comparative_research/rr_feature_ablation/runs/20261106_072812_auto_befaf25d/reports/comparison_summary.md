@@ -1,0 +1,31 @@
+# RR 특징 비교 — Dataset B
+
+탐색적 후속 실험이다. 기존 Test를 여러 차례 확인한 연구이므로 독립적인 확증 결과로 주장하지 않는다.
+
+R0: 두 상대 RR. R1: 절대 RR(초)+두 상대 RR. R2: 과거부터 현재까지 정상 RR로 나눈 5개 RR+두 상대 RR. 현재 이후 RR 입력 없음.
+
+기존 M1 CNN3/정상 평균 Prototype/차이 특징/MLP를 유지한다. 첫 Linear 입력만 514/515/519로 다르다. 같은 초기 CNN·출력층 Seed, Train 가중 CE, 배치128, AdamW3e-4/WD1e-4, 총30epoch(3epoch pilot 포함), patience7.
+
+Oracle: 첫 연속 N5개의 정답으로 정상 기준을 초기화한다. 정상 기준과 그 이전은 제외한다. 정상 기준 파형은 고정하며 학습 Forward마다 최신 CNN으로 재계산한다.
+
+RR clipping은 공통 Train 대상에서만 계산한다. 원본 Manifest와 파형 캐시는 읽기 전용이다. R2 현재 RR 정규화 값과 normal ratio는 의도적으로 중복된다.
+
+model    status  macro_f1  S_precision  S_recall     S_f1     V_f1  N_to_S_FP  best_epoch  validation_macro_f1  training_seconds  parameter_count  accuracy  weighted_f1  total  coverage  S_TP  V_to_S_FP  S_to_N  S_to_V  total_S_predictions  N_precision  N_recall     N_f1  N_support  N_specificity  N_one_vs_rest_accuracy  N_tp  N_tn  N_fp  N_fn  N_sensitivity  N_positive_predictive_value  N_negative_predictive_value  N_false_positive_rate  N_false_negative_rate  N_false_discovery_rate  N_prevalence  N_predicted_prevalence  N_balanced_accuracy  N_matthews_correlation  N_roc_auc  N_average_precision  S_support  S_specificity  S_one_vs_rest_accuracy  S_tp  S_tn  S_fp  S_fn  S_sensitivity  S_positive_predictive_value  S_negative_predictive_value  S_false_positive_rate  S_false_negative_rate  S_false_discovery_rate  S_prevalence  S_predicted_prevalence  S_balanced_accuracy  S_matthews_correlation  S_roc_auc  S_average_precision  V_precision  V_recall  V_support  V_specificity  V_one_vs_rest_accuracy  V_tp  V_tn  V_fp  V_fn  V_sensitivity  V_positive_predictive_value  V_negative_predictive_value  V_false_positive_rate  V_false_negative_rate  V_false_discovery_rate  V_prevalence  V_predicted_prevalence  V_balanced_accuracy  V_matthews_correlation  V_roc_auc  V_average_precision
+   R0 COMPLETED  0.644305     0.042833  0.240987 0.072738 0.908286       2820          12             0.522637         57.690769           117891  0.911001     0.938322  39225  0.795365   127         18     381      19                 2965     0.985351  0.920629 0.951891      37117       0.759013                0.911944 34171  1600   508  2946       0.920629                     0.985351                     0.351958               0.240987               0.079371                0.014649      0.946259                0.884105             0.839821                0.478800   0.932728             0.994872        527       0.926663                0.917451   127 35860  2838   400       0.240987                     0.042833                     0.988969               0.073337               0.759013                0.957167      0.013435                0.075590             0.583825                0.073017   0.796516             0.036608     0.908286  0.908286       1581       0.996148                0.992607  1436 37499   145   145       0.908286                     0.908286                     0.996148               0.003852               0.091714                0.091714      0.040306                0.040306             0.952217                0.904434   0.995882             0.935993
+   R1 COMPLETED  0.698321     0.166279  0.271347 0.206200 0.906744        715          21             0.576813         83.147841           118019  0.965328     0.968561  39225  0.795365   143          2     356      28                  860     0.985616  0.978447 0.982018      37117       0.748577                0.966093 36317  1578   530   800       0.978447                     0.985616                     0.663583               0.251423               0.021553                0.014384      0.946259                0.939375             0.863512                0.687010   0.961271             0.996911        527       0.981472                0.971931   143 37981   717   384       0.271347                     0.166279                     0.989991               0.018528               0.728653                0.833721      0.013435                0.021925             0.626410                0.198766   0.899321             0.135789     0.925560  0.888678       1581       0.996998                0.992632  1405 37531   113   176       0.888678                     0.925560                     0.995332               0.003002               0.111322                0.074440      0.040306                0.038700             0.942838                0.903113   0.993443             0.928278
+   R2 COMPLETED  0.680748     0.121183  0.240987 0.161270 0.902227        920          21             0.594689         83.152787           118531  0.959312     0.964679  39225  0.795365   127          1     373      27                 1048     0.984860  0.972708 0.978746      37117       0.736717                0.960025 36104  1553   555  1013       0.972708                     0.984860                     0.605222               0.263283               0.027292                0.015140      0.946259                0.934583             0.854713                0.647008   0.948311             0.995791        527       0.976200                0.966322   127 37777   921   400       0.240987                     0.121183                     0.989522               0.023800               0.759013                0.878817      0.013435                0.026718             0.608594                0.155061   0.870416             0.094237     0.920949  0.884250       1581       0.996812                0.992275  1398 37524   120   183       0.884250                     0.920949                     0.995147               0.003188               0.115750                0.079051      0.040306                0.038700             0.940531                0.898408   0.990917             0.927820
+
+     split  total  coverage     N    V   S
+     train  31722  0.783298 30606  921 195
+validation   7319  0.899251  7142   20 157
+      test  39225  0.795365 37117 1581 527
+
+S Recall 상승만으로 개선을 주장하지 않는다. S Precision/F1, N→S FP, S support 및 환자별 분포를 함께 확인한다. 단일 Seed이며 통계적 유의성을 검증하지 않았다.
+
+R0 Test Macro-F1=64.43%, S F1=7.27%, N→S FP=2820.
+
+R1의 R0 대비 Test Macro-F1 차이=+5.40pp, S F1 차이=+13.35pp, N→S FP 변화=-2105.
+
+R2의 R0 대비 Test Macro-F1 차이=+3.64pp, S F1 차이=+8.85pp, N→S FP 변화=-1900.
+
+위 차이는 관측된 탐색 결과이며 미래 환자에서의 개선이나 RR 표현의 보편적 우월성을 보장하지 않는다.
